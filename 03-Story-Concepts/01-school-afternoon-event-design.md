@@ -379,3 +379,55 @@ The next event-flow draft should read like one continuous afternoon, not like a 
 ### Approval boundary
 
 This is the user's requested editorial direction and a working quality constraint. It does not approve a final game count, sequence, supporting game, event structure or script. The full research inventory in Sections 14–16 remains preserved for reference; it must not be mechanically inserted into the story.
+
+
+## 18. Mandatory scene admission gate and final-story quality gate — user explicitly confirmed
+
+The user explicitly confirmed the following as a mandatory rule for every game-related scene and, by extension, every proposed story scene:
+
+### Three-question scene admission gate
+
+Before a scene is allowed into the story, ask all three questions:
+
+1. **Does this scene move the story forward?**
+2. **Does this scene reveal something new about a character, a relationship, or an emotion?**
+3. **If this scene is removed, would the story lose an important part?**
+
+**Strict pass/fail rule:**
+- Keep a scene only when the answer to **all three** questions is an unambiguous **YES**.
+- If even one answer is **NO**, remove the scene. Do not keep it merely for nostalgia, variety, visual decoration, historical reference, or to display another game.
+- If an answer is uncertain, the scene has not passed. Improve its story function and test it again; otherwise remove it.
+- This is a hard editorial gate, not a loose guideline or optional checklist.
+
+### Mandatory quality review before any final story is presented
+
+A complete story must pass the agreed review framework before it can be presented to the user as a final story:
+
+1. **Scene-level three-question gate:** every scene must pass all three YES answers above.
+2. **Smoke Test:** evaluate each event/scene for its contribution to story, character, curiosity, emotion or consequence. Target at least 80/100 for essential events; the user has also asked for a particularly low dryness risk and stronger standards for unnecessary scenes.
+3. **Dryness Check:** identify repetitive exposition, unnecessary dialogue, slow sections, disconnected activities, catalogue-like game sequences, generic nostalgia and forced emotion. Lower is better. For the event-sequence draft, the current strict target is 0–8/50.
+4. **First 20-second Hook:** develop at least three distinct hook options, compare and score them, and ensure the selected hook meets the agreed high standard (target at least 45/50).
+5. **Full Story Critical Quality Scorecard (500 points):** assess all ten agreed dimensions, each out of 50:
+   - First 20-sec Hook
+   - Story Concept
+   - Character Development
+   - Event & Conflict
+   - Emotional Depth
+   - Curiosity & Retention Design
+   - Dialogue Quality
+   - Pacing & Flow
+   - Authenticity & Research
+   - Ending & Emotional Payoff
+   Target overall score: at least 450/500, with Hook at least 45/50.
+6. **Critical review and revision:** do not hide weak scores behind a high total. Identify weak dimensions, revise, and rescore. No essential scene may bypass the scene gate.
+7. **Narration polish and final quality review:** check spoken naturalness, pronunciation, sentence length, dialogue, pacing, pauses, continuity, cultural authenticity and ending payoff.
+
+### Presentation and approval boundary
+
+- The assistant may share research, concepts, draft event structures, hooks, outlines and review findings as **Draft / Awaiting User Review** during collaboration.
+- The assistant must **not present a complete story as final** until it has passed the agreed scene gate and the full critical scorecard/review framework.
+- Passing the scorecard does not itself mean the user has approved the story. User approval remains a separate, explicit final step.
+- Never label a story Final, Approved or চূড়ান্ত without the user's explicit approval.
+- Scores are editorial assessments, not guarantees of YouTube retention or audience response. Actual performance can only be evaluated after publication using analytics.
+
+**This rule was explicitly restated and confirmed by the user on 2026-12-17. It is mandatory for Story 01 and the wider storytelling project unless the user explicitly changes it.**
