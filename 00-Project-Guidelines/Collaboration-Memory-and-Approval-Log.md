@@ -69,14 +69,36 @@ This document is the durable reference for collaboration preferences, approval b
 - Thumbnail headline: “স্কুল ছুটির পরের সেই বিকেল”.
 - Thumbnail subtext: “এক দান শেষ, তারপর আরেক দানের বায়না!”. User selected this copy and then explicitly approved the complete script.
 
+
+## Story 02 — approval log
+
+- **Story:** “বাবা যখন মাসের বেতন পেতেন”.
+- Full script explicitly approved by user on 2026-12-17 and saved as `06-Full-Scripts/02-father-salary-day-script-draft.md`. The filename is retained, but the file's internal status is Approved.
+- The approved script includes its Background Music Generation Prompt.
+
+## Story 03 — “মায়ের হাতের রান্না আর পরিবারের সবাই”
+
+### Explicitly agreed series direction (2026-12-17)
+
+The user reframed this as a three-part family-through-time series, not three separate stories about cooking or meal routines. The shared thread is the mother's cooking, while the deeper subject is family togetherness, children growing up and leaving home, and parents' later life.
+
+- **Series name:** “মায়ের হাতের রান্না” — explicitly agreed by the user.
+- **Episode 1 — togetherness:** Develop the original Story 03 foundation as the first period: the family is still together at home, sharing meals. The emotional centre is the ordinary warmth and familiarity of eating together, whose value is not fully understood at the time.
+- **Episode 2 — gradual separation:** The children grow up and begin leaving home for study, work, marriage or their own lives. The family no longer gathers as it once did. Show gradual everyday changes rather than relying on one melodramatic farewell.
+- **Episode 3 — parents' present life:** Mother and father live together while their children have their own lives. The mother may still cook for everyone and hope to share a meal; the children miss her cooking but cannot have it as part of everyday life. Include the parents' own companionship, habits, small joys and relationship; do not make this only a story of sadness or waiting.
+- The three episodes should connect as one larger family story, but each must also be emotionally and narratively understandable on its own.
+- The ending of the third episode should leave a gentle emotional invitation to spend time with one's parents, not merely sadness.
+
+### Status and open decisions
+
+- The three-part series concept and the above creative direction are agreed.
+- This does **not** mean episode-level foundations, hooks, event designs, outlines or scripts have been approved; those stages remain to be developed and approved incrementally.
+- Exact timeline and year span across the three episodes remain open.
+- Next step: agree the broad timeline, then develop Episode 1's foundation and event design in sequence.
+
 ## Current workflow state
 
-- Foundation: approved.
-- Hook 1 / Version A: approved.
-- Story Outline (six movements): approved.
-- Full Story Script — **Approved by User on 2026-12-17**. Saved as `06-Full-Scripts/01-school-afternoon-script-approved.md`. The superseded Draft 1 filename was removed after the approved copy was created.
-- Background Music Generation Prompt added to the end of the approved script on 2026-12-17. This is a supplementary production section and does not change the approved story narrative.
-- Approved publication copy: YouTube Title “স্কুল ছুটির পরের সেই বিকেল”; Thumbnail Headline “স্কুল ছুটির পরের সেই বিকেল”; Thumbnail Subtext “এক দান শেষ, তারপর আরেক দানের বায়না!”
-- Story 01 is approved and closed. Do not revise its approved script unless the user explicitly requests a revision.
-- **Next story in the publishing calendar:** Story 02 — “বাবা যখন মাসের বেতন পেতেন”. Start a new story workflow and inspect the existing repository research/notes before proposing anything.
+- Story 01: approved and closed.
+- Story 02: full script approved by user on 2026-12-17.
+- Story 03: three-part series direction and series name “মায়ের হাতের রান্না” agreed on 2026-12-17. Episode foundations and all subsequent creative artifacts remain open; the timeline is the next decision.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
