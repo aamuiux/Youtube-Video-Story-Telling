@@ -127,7 +127,7 @@ Narrator বারবার “আগের দিনগুলো কত সু�
 - Ending direction (মাগরিবের আগে মায়ের ডাক/বাবার বকুনি/বন্ধুর সঙ্গে বাড়ি ফেরা): **User-proposed direction; awaiting explicit approval.**
 
 
-## 10. Story Foundation — proposals awaiting user decision
+## 10. Story Foundation — original proposals (superseded by user approval in Section 11)
 
 The following are assistant proposals for discussion, not user-approved decisions.
 
@@ -156,9 +156,9 @@ Three options under consideration:
 ### Current proposal summary
 | Foundation element | Assistant proposal | Status |
 |---|---|---|
-| Time period | 1998 | Awaiting user decision |
-| Environment | C — fictional rural/small-town in-between settlement | Awaiting user decision |
-| Narration | C — hybrid, cinematic portion dominant | Awaiting user decision |
+| Time period | 1998 | Approved by user — see Section 11 |
+| Environment | C — fictional rural/small-town in-between settlement | Approved by user — see Section 11 |
+| Narration | C — hybrid, cinematic portion dominant | Approved by user — see Section 11 |
 
 No Story Foundation choice in this section is approved or final. User feedback is required before treating any of these as selected.
 
@@ -236,3 +236,39 @@ Potential narrative rhythm to explore:
 - The game itself and children's playful negotiations carry the scene forward.
 - Family calls and the approaching evening gradually make it harder to continue.
 This is a development possibility, not an approved sequence or ending.
+
+
+## 14. Correction — preserve the full researched game palette
+
+The user correctly pointed out that the story's playtime was never intended to be narrowed to only গোল্লাছুট, ক্রিকেট and মার্বেল. Earlier collaborative research had gathered a broader pool of games. The assistant's recent three-game progression was an over-narrowing and should not replace that broader research.
+
+### Previously documented game inventory
+**Explicitly highlighted in the original working notes:**
+- গোল্লাছুট
+- বউচি
+- কানামাছি
+- লাফদড়ি
+- ক্রিকেট
+- ফুটবল
+
+**Additional games already listed for consideration:**
+- মার্বেল/গুলি
+- ডাংগুলি
+- লাটিম
+- এক্কা-দোক্কা
+- দাঁড়িয়াবান্ধা
+- লুকোচুরি
+- রুমাল চোর
+- কাবাডি/হাডুডু
+- ঘুড়ি ওড়ানো
+
+### Corrected creative direction
+- The story should portray a **full after-school afternoon**, not a story limited to one game.
+- Keep the entire researched game inventory available during Event Design.
+- Do not automatically force every game into the final story. Select a varied and believable set according to the fictional settlement, children's ages, available space, group size, time of day and natural transitions.
+- Games can appear in different combinations and at different levels of narrative importance. One game may create a central incident, while others can shape the afternoon's rhythm and texture.
+- Do not reduce the sequence to a checklist or montage. Every transition between games must feel motivated by the children and the situation.
+- The previously discussed C3-A (গোল্লাছুটের শেষ দান), C3-B (cricket dispute), and C3-C (lost marble) remain useful **individual event ideas**, not an exclusive list of the games the story may contain.
+
+### Approval / continuity note
+The user's preference for গোল্লাছুটের শেষ দান as the most evocative idea remains a positive preference signal and a possible strong event within the wider afternoon. It does not mean the whole story should contain only গোল্লাছুট, nor does it exclude the other researched games. The full Event Design remains open for collaborative refinement.
