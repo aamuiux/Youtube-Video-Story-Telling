@@ -161,3 +161,22 @@ Three options under consideration:
 | Narration | C — hybrid, cinematic portion dominant | Awaiting user decision |
 
 No Story Foundation choice in this section is approved or final. User feedback is required before treating any of these as selected.
+
+
+## 11. Story Foundation — user-approved decisions
+
+The user explicitly agreed to the assistant's proposed Story Foundation summary. The following three decisions are approved for Story 01:
+
+1. **Time period:** 1998.
+2. **Local environment:** a fictional settlement between village and small town; the story remains village-rooted, with rural atmosphere as its center.
+3. **Narration style:** a hybrid of memoir-style and cinematic narration, with cinematic third-person scenes, dialogue and action taking precedence.
+
+The previously agreed narration principle remains in force: do not repeatedly tell the audience that the past was beautiful or instruct them how to feel. Let scenes, dialogue, behavior, setting and everyday details evoke the memory.
+
+### Approval log update
+- Story Foundation time period (1998): explicitly approved by user.
+- Story Foundation environment (fictional rural/small-town in-between settlement, village-rooted): explicitly approved by user.
+- Story Foundation narration style (hybrid, cinematic portion dominant): explicitly approved by user.
+- These approvals apply to the three Foundation decisions only; they do not constitute approval of the complete story, detailed event design, characters, outline or script.
+
+**Status:** Story Foundation decisions approved; Event Design refinement remains in progress.
