@@ -277,19 +277,16 @@
 
 ## Background Music Generation Prompt
 
-Create an original instrumental background score for a nostalgic Bengali storytelling video set in a fictional rural Bangladeshi small settlement in 1998. The story follows an ordinary salary day in a modest family: a father returns from work, the family plans household purchases, a child receives a small school item, and the father postpones buying something for himself.
+**ব্যবহার:** এই গল্পের ভয়েসওভারের নিচে ব্যবহারের জন্য একটি instrumental background score। মিউজিক যেন গল্পের সংলাপ ও narration-কে ঢেকে না ফেলে।
 
-**Mood:** Warm, intimate, grounded, gently nostalgic, affectionate but never overly sentimental.
+**Music Prompt (Google Flow Music / Suno AI):**
 
-**Instrumentation:** Soft acoustic guitar, mellow piano, subtle bamboo flute, delicate plucked strings, restrained organic hand percussion, and a very light ambient texture.
+Create an original, instrumental background music track for a nostalgic Bengali storytelling video set in a rural Bangladeshi small settlement in 1998, on an ordinary family salary day. The mood should feel warm, intimate, grounded, and gently nostalgic — capturing a father's return from work, a family's everyday preparations, a child's small excitement, and the quiet feeling of an ordinary afternoon at home and in the local market. Use soft acoustic guitar or mellow plucked strings, light bamboo-flute phrases, delicate hand percussion, and a subtle warm melodic texture. Begin with a light, familiar, gently curious feeling; let the middle carry a little more movement and warmth during the family's preparations and market visit; gradually soften toward a tender, reflective ending as the day settles and the child later understands the small thing his father postponed buying. Keep the arrangement minimal, organic, and emotionally understated. No vocals, no lyrics, no dramatic orchestral swell, no heavy drums, and no overly sad or sentimental melody. Leave plenty of space for Bengali narration; keep the music gentle and unobtrusive. Compose an original melody, not an imitation of any existing song or artist.
 
-**Musical progression:**
-- Opening: A calm, familiar melody with a gentle sense of anticipation, suggesting an ordinary morning.
-- Family conversation and salary arrival: Warm, understated piano and acoustic strings.
-- Market sequence: Slightly brighter rhythmic movement, light percussion and playful plucked notes, without becoming overly cheerful.
-- The father's postponed purchase: Gradually simplify the arrangement; use a subtle, reflective melodic phrase without a dramatic emotional swell.
-- Ending: A tender, understated resolution that feels like remembering an ordinary childhood moment years later.
+**Suggested structure:**
+- Opening: warm, everyday morning atmosphere with gentle anticipation.
+- Middle: light rhythmic movement to support the family preparations and market visit.
+- Ending: gradually calmer, warm and reflective, leaving space for the final realization.
 
-**Production requirements:** Instrumental only, no vocals, no lyrics, no spoken words. Keep the arrangement minimal and leave generous space for Bengali narration and dialogue. Avoid heavy drums, dramatic orchestral music, exaggerated sadness, melodramatic crescendos, or overly sweet melodies. Use an original composition and do not imitate any existing song or artist.
+**Production note:** ভয়েসওভারের নিচে মিউজিকের ভলিউম কম রাখবে। সংলাপ বা গুরুত্বপূর্ণ আবেগের মুহূর্তে মিউজিক যেন মনোযোগ কেড়ে না নেয়।
 
-**Mixing note:** Keep the music low and supportive beneath the narration. Dialogue and storytelling must remain clearly audible throughout.
