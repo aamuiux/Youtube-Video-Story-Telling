@@ -341,3 +341,41 @@ Develop 2–3 natural transition patterns between the games and identify one sma
 - Full-afternoon multi-game approach: consistent with the user's correction and project direction; no specific sequence has been explicitly approved.
 - Gol্লাছুট "last round": leading event element based on the user's positive preference; not final approval.
 - Game order, game count, individual transitions and ending details: awaiting user review.
+
+
+## 17. User direction — stricter dryness control and purposeful game selection
+
+The user clarified the quality bar for the multi-game afternoon:
+
+- The Dryness Check must be meaningfully lower than the previous draft's 18/50; the user wants the risk reduced as far as practical.
+- Do not turn the afternoon into a catalogue, checklist, or montage of games.
+- The research inventory may contain 10, 12, 15 or 20 games, but the story should retain only the games that are highly relatable and genuinely strengthen the storytelling.
+- The story's narrative flow must remain continuous. Game changes must not feel like a change of topic or a sequence of disconnected demonstrations.
+
+### Revised editorial rule (working direction)
+
+**Research broadly; show selectively.** The long game inventory is a research resource, not a content quota.
+
+For the actual story:
+1. Use **one primary game** as the narrative anchor. Current leading candidate: গোল্লাছুটের "শেষ দান", because the user found this idea especially evocative. This remains a leading direction, not final approval.
+2. Add **at most one supporting game** only if it creates a meaningful, natural story beat or transition. Do not add it merely to show variety.
+3. A third game may appear only as an incidental background detail, without a separate explanation or scene. If it adds no story value, omit it.
+4. Do not explain game rules unless a tiny detail is essential to understand the action. Let the children's dialogue, choices and playful disagreements communicate what is happening.
+5. Never announce transitions as a list (e.g. "তারপর তারা ক্রিকেট খেলল, এরপর মার্বেল..."). If a game changes, the cause must arise from the scene: a child joining/leaving, the group splitting, an object/action naturally redirecting attention, or the main activity reaching a believable pause.
+6. Preserve the story's central thread — "আরেকটু খেলি, তারপর বাড়ি যাব" — and the gradual approach of evening. The story is about the children and their freedom, not about documenting games.
+7. Do not force a second game. If the strongest version works with only গোল্লাছুট, keep only গোল্লাছুট and let other children, the setting and the passage of time create the wider afternoon atmosphere.
+
+### Revised quality targets
+
+- **Dryness Check target: 0–8/50** for the event sequence draft. This is a strict editorial target, not a guarantee or audience metric.
+- **Smoke Test target: at least 90/100** for every major beat. Remove any beat that exists only to display another game.
+- Every game-related beat must do at least one clear job: reveal a child's personality, create a small consequence, deepen a relationship, renew curiosity, or move the afternoon toward the ending.
+- If removing a game does not weaken character, event, emotion or pacing, remove it.
+
+### How the next revision will be judged
+
+The next event-flow draft should read like one continuous afternoon, not like a list of activities. It should be possible to summarise the story without naming a string of games. The main question for every proposed game is not "Was this game played in the 1990s?" but "Does showing this game make this particular story better?"
+
+### Approval boundary
+
+This is the user's requested editorial direction and a working quality constraint. It does not approve a final game count, sequence, supporting game, event structure or script. The full research inventory in Sections 14–16 remains preserved for reference; it must not be mechanically inserted into the story.
