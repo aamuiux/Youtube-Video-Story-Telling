@@ -1,7 +1,7 @@
 # Story 01 — Story Outline
 
 **Working title:** নব্বইয়ের দশকের স্কুল ছুটির পরের সেই বিকেল  
-**Status:** Draft — Awaiting User Approval  
+**Status:** Explicitly Approved by User  
 **Date:** 2026-12-17
 
 ## 1. Approved foundation and creative boundaries
@@ -147,7 +147,7 @@ These are editorial estimates for the outline only, not audience data or a final
 ## 8. Approval log
 
 - Hook 1 / Version A: **Explicitly approved by user**.
-- Story Outline (six movements): **Draft — Awaiting User Approval**.
+- Story Outline (six movements): **Explicitly approved by user on 2026-12-17**.
 - One foreground game (গোল্লাছুট): **Current selected development direction; outline implementation awaits approval**.
 - Maghrib-before-home ending details: **User-proposed direction; awaiting explicit approval**.
 - No character design/build is included in this work.
