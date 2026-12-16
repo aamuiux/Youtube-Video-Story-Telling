@@ -93,8 +93,8 @@ The user reframed this as a three-part family-through-time series, not three sep
 
 - The three-part series concept and the above creative direction are agreed.
 - This does **not** mean episode-level foundations, hooks, event designs, outlines or scripts have been approved; those stages remain to be developed and approved incrementally.
-- Exact timeline and year span across the three episodes remain open.
-- Next step: agree the broad timeline, then develop Episode 1's foundation and event design in sequence.
+- **Broad timeline explicitly agreed by user on 2026-12-17:** Episode 1: 1998–2000; Episode 2: 2008–2015; Episode 3: 2026. These are the agreed broad time windows; exact scene dates and continuity details remain open.
+- Next step: develop Episode 1's Story Foundation for review; after approval, proceed to Event Design. Do not jump ahead.
 
 ## Current workflow state
 
