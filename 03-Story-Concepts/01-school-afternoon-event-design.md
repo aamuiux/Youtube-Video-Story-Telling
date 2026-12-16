@@ -125,3 +125,39 @@ Narrator বারবার “আগের দিনগুলো কত সু�
 - Emotional Core C (শৈশবের স্বাধীনতা): **Selected as development direction; not approved as final.**
 - Narration principle (নস্টালজিয়া সরাসরি বলে না দিয়ে দৃশ্য ও আচরণে প্রকাশ): **User explicitly agreed to this specific creative principle.**
 - Ending direction (মাগরিবের আগে মায়ের ডাক/বাবার বকুনি/বন্ধুর সঙ্গে বাড়ি ফেরা): **User-proposed direction; awaiting explicit approval.**
+
+
+## 10. Story Foundation — proposals awaiting user decision
+
+The following are assistant proposals for discussion, not user-approved decisions.
+
+### Time period
+- **Proposed:** 1998 (late 1990s).
+- Rationale: a specific year can help keep school details, everyday objects, clothing, transport, and routines coherent.
+- Historical caution: do not infer one uniform school experience across Bangladesh. Compulsory primary education was phased in during the early 1990s; school models and schedules varied. BRAC non-formal schools, for example, differed from conventional formal schools in hours and uniform requirements.
+- References for research: UNICEF Bangladesh education programme evaluation; ERIC report on BRAC Non-Formal Primary Education; UNICEF State of the World's Children 1990.
+
+### Local environment
+Three options under consideration:
+- **A — Village-centered:** small school, pond bank, open field, village lanes, local bazaar, house courtyards.
+- **B — Small-town-centered:** neighborhood roads, local shops, school, closely spaced homes, small playing field.
+- **C — Rural/small-town in-between fictional settlement:** rural landscape and community life, with a nearby bazaar, mixed house types, school and familiar neighborhood spaces.
+
+**Assistant's tentative recommendation:** C, while keeping the story village-rooted rather than city-centered. A fictional place name can be considered later.
+
+### Narration style
+Three options under consideration:
+- **A — Memoir-style:** a narrator personally recalls a childhood afternoon; intimate and conversational.
+- **B — Cinematic third-person:** narrator observes the afternoon from outside; action, dialogue and atmosphere carry the story.
+- **C — Hybrid:** a brief reflective opening, then predominantly cinematic third-person storytelling through scenes, dialogue and character behavior.
+
+**Assistant's tentative recommendation:** C, with B dominant. This should follow the already agreed narration principle: do not repeatedly tell the audience that the past was beautiful; let scenes, dialogue, behavior and atmosphere evoke the memory.
+
+### Current proposal summary
+| Foundation element | Assistant proposal | Status |
+|---|---|---|
+| Time period | 1998 | Awaiting user decision |
+| Environment | C — fictional rural/small-town in-between settlement | Awaiting user decision |
+| Narration | C — hybrid, cinematic portion dominant | Awaiting user decision |
+
+No Story Foundation choice in this section is approved or final. User feedback is required before treating any of these as selected.
