@@ -289,3 +289,55 @@ The user explicitly requested that the following working principles be retained 
 
 ### User's explicit concern
 The user is frustrated by having to repeatedly correct small omissions and restate decisions despite remaining in the same conversation. The assistant should treat continuity and reducing the user's cognitive/workload as core responsibilities of this collaboration.
+
+
+## 16. Full-afternoon Event Design — first sequence draft
+
+**Status:** Draft — Awaiting User Review. This is a proposed event flow, not an approved outline or script.
+
+### Design intent
+The story depicts a full after-school afternoon, not a single-game story. The full researched game inventory remains available. গোল্লাছুটের "শেষ দান" is a potentially important moment because the user said it resonates strongly, but it does not exclude the other games.
+
+### Proposed sequence
+
+#### Beat 1 — School dismissal and the familiar stopping place
+A group of children walk home after school. They pass a familiar open space and one suggests playing for a little while. Some hesitate because they may be late, but the group leaves bags aside and stops.
+
+#### Beat 2 — গোল্লাছুট: the "last round"
+The children begin গোল্লাছুট. Their locally agreed rules, playful disputes and changing fortunes create the first sustained game scene. Someone says this is the last round; when it ends, another child asks for one more turn. This is the leading candidate for the central recurring beat.
+
+#### Beat 3 — The play area becomes a shared world
+More children arrive, or children shift naturally between activities. Different groups can play different games in nearby parts of the same shared space. Possible activities include cricket, football, লাফদড়ি and বউচি. Not everyone must join the same game; the scene should show a lively, believable mix rather than a checklist.
+
+#### Beat 4 — Smaller games and changing attention
+As groups change and energy shifts, some children may play মার্বেল/গুলি or লাটিম; other games such as কানামাছি, এক্কা-দোক্কা, লুকোচুরি, ডাংগুলি, দাঁড়িয়াবান্ধা, রুমাল চোর or কাবাডি/হাডুডু remain candidates if the place, group size, available space and time support them. ঘুড়ি ওড়ানো may be used only if it naturally fits the chosen afternoon and setting.
+These are options, not a requirement to include every game.
+
+#### Beat 5 — Family calls and the gradual return home
+One child is called home by a family member; others leave for their own reasons or accompany a friend. The group thins gradually. The play space becomes quiet before Maghrib. The ending should remain observational and restrained, without a narrator explaining the nostalgia.
+
+### Narrative cohesion device to explore
+The phrase or idea "আরেকটু খেলি, তারপর বাড়ি যাব" can recur in different forms as the children move between activities. Each new game should arise from a believable choice, a change in group size, a nearby game's invitation, or the natural end of the previous activity. Avoid mechanical transitions of "game A, then game B, then game C."
+
+### Authenticity and production guardrails
+- Do not assume all listed games were played by every child or in every locality.
+- Avoid assigning games rigidly by gender.
+- Do not invent exact local rules until the fictional settlement and participant group are defined; rules varied.
+- Keep the full game inventory visible during selection:
+  - গোল্লাছুট, বউচি, কানামাছি, লাফদড়ি, ক্রিকেট, ফুটবল
+  - মার্বেল/গুলি, ডাংগুলি, লাটিম, এক্কা-দোক্কা, দাঁড়িয়াবান্ধা, লুকোচুরি, রুমাল চোর, কাবাডি/হাডুডু, ঘুড়ি ওড়ানো
+- The final story should use a purposeful subset, not necessarily every game. A game should earn its place by revealing character, changing the group's activity, creating a memorable moment or moving the afternoon toward its ending.
+- Period and local authenticity still need checking against 1998 and the selected fictional settlement before final scriptwriting.
+
+### Preliminary editorial review
+- Smoke Test: 86/100 — the sequence can support a full afternoon and show a varied play culture, but the transitions and central narrative thread still need sharpening.
+- Dryness Check: 18/50 — risk of becoming a catalogue/montage if too many games receive equal treatment.
+These are subjective editorial estimates, not audience data.
+
+### Next refinement task
+Develop 2–3 natural transition patterns between the games and identify one small recurring thread that connects the afternoon without forcing high drama. Then review the event beats for redundancy and decide which games earn foreground, background or brief mention.
+
+### Approval boundary
+- Full-afternoon multi-game approach: consistent with the user's correction and project direction; no specific sequence has been explicitly approved.
+- Gol্লাছুট "last round": leading event element based on the user's positive preference; not final approval.
+- Game order, game count, individual transitions and ending details: awaiting user review.
