@@ -431,3 +431,129 @@ A complete story must pass the agreed review framework before it can be presente
 - Scores are editorial assessments, not guarantees of YouTube retention or audience response. Actual performance can only be evaluated after publication using analytics.
 
 **This rule was explicitly restated and confirmed by the user on 2026-12-17. It is mandatory for Story 01 and the wider storytelling project unless the user explicitly changes it.**
+
+
+## 19. Event Design Refinement — one-game narrative, full-afternoon feeling
+
+**Status:** Draft — Awaiting User Review. This is a proposed event structure, not an approved outline, character design or script.
+
+### Core editorial decision for this draft
+
+Build the whole afternoon around **গোল্লাছুটের "শেষ দান"** as the single foreground game. Do not add a second game scene just to demonstrate the variety of 1990s childhood games. The broader game inventory remains preserved in Section 14; it is a research bank, not a checklist.
+
+A second game is not currently needed. If a later review reveals a genuine story purpose for one, it must pass the mandatory three-question scene gate before inclusion.
+
+The story is about a group of children repeatedly delaying their return home, and about the small negotiations, friendships and changing mood of that afternoon. It is not a story about listing or explaining games.
+
+### Proposed continuous event flow
+
+#### Beat 1 — School lets out; the way home becomes a detour
+The children leave school and begin walking home together. Their bags, school clothes and the familiar village-rooted path establish the 1998 setting through lived details rather than a paragraph of nostalgic explanation. At the familiar open place, the group slows down. Someone suggests one quick round before going home.
+
+**Scene function:** Establish the everyday world, introduce the group and create the choice that starts the afternoon's delay.
+
+**Three-question gate:**
+- Moves the story forward? YES — takes the children from school toward the central event.
+- Reveals character/relationship/emotion? YES — shows their shared instinct to stop and play, despite knowing they should go home.
+- If removed, would an important part be lost? YES — the decision to stop is the cause of the whole afternoon's story.
+**Decision:** Keep, subject to later script-level tightening.
+
+#### Beat 2 — The group negotiates the game
+The children put their bags aside and begin sorting out who will play which side / who takes the first turn, using locally plausible rules to be established after the participant group and setting are defined. A small disagreement or playful protest gives the children distinct voices. Keep the exchange brief; do not explain the rules to the audience.
+
+**Scene function:** Turn a general intention to play into an actual shared event; introduce personality through action and dialogue.
+
+**Three-question gate:**
+- Moves the story forward? YES — starts the game.
+- Reveals character/relationship/emotion? YES — shows who is competitive, who negotiates, who jokes and who gives way.
+- If removed, would an important part be lost? YES — the group dynamic and the game's start would feel unearned.
+**Decision:** Keep only the necessary negotiation; remove any rule explanation that does not affect the action.
+
+#### Beat 3 — The first round catches everyone up in the moment
+The game takes over. The children focus on the immediate contest: calling to one another, reacting to a near escape or a disputed moment, laughing and protesting. Use one clear, visually readable incident rather than a string of game actions. A child who had said they could only stay briefly becomes just as invested as the others.
+
+**Scene function:** Let the audience experience the pleasure and freedom of play; establish why the children do not want to stop.
+
+**Three-question gate:**
+- Moves the story forward? YES — deepens the central event and makes stopping harder.
+- Reveals character/relationship/emotion? YES — reveals competitive energy, friendship and how quickly a child gets absorbed.
+- If removed, would an important part be lost? YES — without experiencing the play, the repeated decision to stay has no emotional basis.
+**Decision:** Keep one sustained, specific game moment; avoid a montage of moves or multiple rounds that do the same job.
+
+#### Beat 4 — “এই দানটাই শেষ”
+As the round nears its end, one child announces that this is the last turn and then going home. The others agree. The round ends, but the group is reluctant to break apart. Another child asks for just one more. Crucially, the child who was in a hurry also finds a reason to stay.
+
+**Scene function:** Create the story's central, relatable contradiction: the children know they should go, but none wants to be the first to stop.
+
+**Three-question gate:**
+- Moves the story forward? YES — shifts the event from one round to the decision about whether to continue.
+- Reveals character/relationship/emotion? YES — shows their shared attachment to the moment and the playful way they persuade one another.
+- If removed, would an important part be lost? YES — this is the central emotional and narrative hinge.
+**Decision:** Keep. Avoid repeating the same “one more” exchange too many times; one strong recurrence is enough.
+
+#### Beat 5 — The group begins to thin
+A child is called from home or remembers a family instruction and has to leave. The remaining children react naturally: a brief protest, a promise to continue another day, or a practical adjustment to the group. The game may pause or its remaining players may finish the agreed last turn, but do not create another game or a new subplot. The change in group size makes the approaching end tangible.
+
+**Scene function:** Introduce the first real consequence of time passing and make the children confront the fact that the afternoon cannot continue indefinitely.
+
+**Three-question gate:**
+- Moves the story forward? YES — the group starts to break up.
+- Reveals character/relationship/emotion? YES — shows how the children respond when one friend has to leave.
+- If removed, would an important part be lost? YES — without a departure, the transition from carefree play to homeward movement would feel abrupt.
+**Decision:** Keep one meaningful departure; do not stage several repetitive family-call scenes.
+
+#### Beat 6 — The last turn and the walk home
+The remaining children finish the last agreed turn or accept that the game is over. More children leave for their homes; one may walk with a friend. The setting changes through restrained sensory details: the light, the quieter path, the familiar sounds that signal evening. The play area gradually empties. The narrator does not explain that childhood was beautiful or tell the audience to feel sad.
+
+**Scene function:** Resolve the central promise to stop playing, complete the afternoon's movement and deliver the emotional payoff through an ordinary departure.
+
+**Three-question gate:**
+- Moves the story forward? YES — resolves the event and brings the children homeward.
+- Reveals character/relationship/emotion? YES — shows their different ways of leaving and the quiet acceptance that playtime is over for today.
+- If removed, would an important part be lost? YES — the story would lack its resolution and emotional landing.
+**Decision:** Keep, but make the ending visual and restrained; avoid an extra explanatory monologue.
+
+### What is deliberately not included in this draft
+
+- No separate cricket, football, marble, লাটিম or other game scene.
+- No parade of children demonstrating different games.
+- No extended explanation of গোল্লাছুট rules.
+- No repeated family-call scenes that perform the same function.
+- No forced dramatic incident, accident, quarrel or sentimental speech.
+- No narrator repeatedly commenting on how beautiful the past was.
+
+Other games may remain faintly present in the wider world only if a background detail is natural and does not become a separate scene. Even a background action should not distract from the central event.
+
+### Preliminary quality review
+
+These are editorial estimates for this event structure, not audience data and not a substitute for the full story scorecard.
+
+| Beat | Smoke Test | Three-question gate | Dryness risk |
+|---|---:|---|---:|
+| 1. School dismissal and detour | 92/100 | YES / YES / YES | 1/50 |
+| 2. Group negotiates the game | 90/100 | YES / YES / YES | 1/50 |
+| 3. First round absorbs the group | 93/100 | YES / YES / YES | 1/50 |
+| 4. “এই দানটাই শেষ” | 96/100 | YES / YES / YES | 0/50 |
+| 5. First child leaves | 91/100 | YES / YES / YES | 1/50 |
+| 6. Last turn and walk home | 93/100 | YES / YES / YES | 1/50 |
+
+**Provisional overall Dryness Check: 5/50.** This is a forecast for the proposed event flow, not a claim that a finished script has passed. The score must be reassessed after character design, outline and scriptwriting. If any scene fails even one of the three questions during later review, remove or redesign it regardless of the numerical score.
+
+### Remaining uncertainties before the next stages
+
+- Exact ages / class range and group size are not yet set.
+- Local Gol্লাছুট rules and terminology should be checked against the fictional settlement and the selected age group before scripting; do not assume one uniform rule set.
+- Character identities, relationships, dialogue and the exact family-call pattern remain open.
+- The user's proposed Maghrib-before-home ending direction remains a user-proposed direction awaiting explicit final approval; this draft uses the broad idea of the evening approaching without locking exact details.
+
+### Next step
+
+If the user accepts this event-flow direction, develop the character roles and relationship map around the story's central contradiction. Before that, do not proceed to full script. Hook options and the later outline will still be developed and reviewed under the agreed quality gates.
+
+### Approval boundary
+
+- One foreground game (গোল্লাছুট) for this draft: assistant's current recommendation, awaiting user review.
+- Six-beat event flow: Draft — Awaiting User Review.
+- No second game scene: deliberate editorial choice for this draft, not a permanent ban.
+- All beats remain subject to the mandatory three-question gate and the full critical scorecard.
+- No story content is Final or Approved by this section.
