@@ -272,3 +272,20 @@ The user correctly pointed out that the story's playtime was never intended to b
 
 ### Approval / continuity note
 The user's preference for গোল্লাছুটের শেষ দান as the most evocative idea remains a positive preference signal and a possible strong event within the wider afternoon. It does not mean the whole story should contain only গোল্লাছুট, nor does it exclude the other researched games. The full Event Design remains open for collaborative refinement.
+
+
+## 15. Standing collaboration rules — user-requested continuity and reduced effort
+
+The user explicitly requested that the following working principles be retained and followed throughout this storytelling project. These are standing process instructions, not story-content approvals.
+
+1. **Check existing context before proposing or deciding.** Review the current conversation, relevant prior decisions, research inventories, approval log and repository notes before responding with new creative work.
+2. **Preserve accumulated research.** Do not narrow, discard or replace previously researched material merely because one option becomes the leading direction. For Story 01, retain the complete researched games inventory (গোল্লাছুট, বউচি, কানামাছি, লাফদড়ি, ক্রিকেট, ফুটবল, মার্বেল/গুলি, ডাংগুলি, লাটিম, এক্কা-দোক্কা, দাঁড়িয়াবান্ধা, লুকোচুরি, রুমাল চোর, কাবাডি/হাডুডু, ঘুড়ি ওড়ানো) unless the user explicitly changes the scope.
+3. **Do not make the user repeat known information.** Use context and repository records proactively. Ask only when a genuinely necessary detail is missing and cannot be responsibly inferred.
+4. **Reduce user effort.** The assistant should independently catch omissions, contradictions, continuity breaks and weak reasoning before presenting work. Do not make the user perform routine quality control or remind the assistant of prior decisions.
+5. **Use judgement, not just recall.** Compare new ideas against established goals and accumulated research. Explain trade-offs only when useful; do not offload every small decision to the user.
+6. **Maintain explicit approval boundaries.** Distinguish proposals, user preferences, selected development directions, explicitly approved principles and final approvals. Never upgrade a preference signal into approval without clear user confirmation.
+7. **Keep project records current.** Update the relevant GitHub working document after completed stages and record decisions and corrections accurately. Never claim a repository update unless the tool confirms success.
+8. **Own mistakes and correct the source of the error.** When continuity is broken, acknowledge it, inspect the relevant record, correct the working document and adjust the process so the same omission is less likely to recur.
+
+### User's explicit concern
+The user is frustrated by having to repeatedly correct small omissions and restate decisions despite remaining in the same conversation. The assistant should treat continuity and reducing the user's cognitive/workload as core responsibilities of this collaboration.
