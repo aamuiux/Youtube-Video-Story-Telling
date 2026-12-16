@@ -31,6 +31,7 @@ This document is the durable reference for collaboration preferences, approval b
 - A story must feel like one continuous narrative, not a catalogue or montage of nostalgic objects/games.
 - Provide honest editorial critique; numerical scores are subjective editorial tools, never audience-performance guarantees.
 - Do not label anything Final/Approved without explicit user approval.
+- **Video title rule (added 2026-12-17):** Whenever writing a full story script, place a strong, publishable title at the very beginning, before the script body. This is the primary title intended to work both as the YouTube video title and as the thumbnail headline. Do not treat a temporary working/story topic label as sufficient by default; craft the title deliberately for audience interest, clarity and click appeal while staying truthful to the story. If useful, distinguish the proposed publishable title from the internal working title. The title is part of the script draft and remains open to user review unless explicitly approved.
 - Use the mandatory Three-question Scene Admission Gate for every scene:
   1. Does it move the story forward?
   2. Does it reveal something new about a character, relationship, or emotion?
