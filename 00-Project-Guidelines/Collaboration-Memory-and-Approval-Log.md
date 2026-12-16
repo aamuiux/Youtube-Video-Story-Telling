@@ -75,7 +75,8 @@ This document is the durable reference for collaboration preferences, approval b
 - Foundation: approved.
 - Hook 1 / Version A: approved.
 - Story Outline (six movements): approved.
-- Full Story Script — Draft 1: written and saved on 2026-12-17; **Awaiting User Review and Approval**. The draft is in `06-Full-Scripts/01-school-afternoon-script-draft-01.md`.
-- The YouTube title and thumbnail headline were added to the top of Draft 1 as proposals on 2026-12-17; supporting subtext still needs to be added.
-- **Next agreed step:** review Draft 1 against the mandatory scene gate, Smoke Test, Dryness Check and 500-point scorecard; revise before seeking final script approval.
+- Full Story Script — **Approved by User on 2026-12-17**. Saved as `06-Full-Scripts/01-school-afternoon-script-approved.md`. The superseded Draft 1 filename was removed after the approved copy was created.
+- Approved publication copy: YouTube Title “স্কুল ছুটির পরের সেই বিকেল”; Thumbnail Headline “স্কুল ছুটির পরের সেই বিকেল”; Thumbnail Subtext “এক দান শেষ, তারপর আরেক দানের বায়না!”
+- Story 01 is approved and closed. Do not revise its approved script unless the user explicitly requests a revision.
+- **Next story in the publishing calendar:** Story 02 — “বাবা যখন মাসের বেতন পেতেন”. Start a new story workflow and inspect the existing repository research/notes before proposing anything.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
