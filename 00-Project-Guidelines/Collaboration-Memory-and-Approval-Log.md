@@ -18,7 +18,7 @@ This document is the durable reference for collaboration preferences, approval b
 4. Preserve small observations, corrections, constraints, and editorial preferences the user points out. Record them as standing collaboration rules when they apply across the project, or under the specific story when local.
 5. Do not ask the user to repeat information already recorded. Retrieve and use the repository notes before the next step.
 6. Never silently resolve a contradiction or promote an assistant suggestion into a user decision. Ask one focused question only when a genuine decision is necessary.
-7. The user wants the assistant to take responsibility for continuity: track what was approved, what remains open, and what the next agreed step is.
+7. The user wants the assistant to take responsibility for continuity: track what was approved, what remains open, and the next agreed step.
 8. After each explicit approval or material correction, update the relevant story file and this log where appropriate. Only claim a repository update after a successful GitHub result.
 9. User's requested scope: story research, story development, plotting, outlining, scriptwriting and editorial review only. Do not create character designs, SVGs, rigs, animation assets or character-build outputs. The user handles character design separately.
 
@@ -31,7 +31,7 @@ This document is the durable reference for collaboration preferences, approval b
 - A story must feel like one continuous narrative, not a catalogue or montage of nostalgic objects/games.
 - Provide honest editorial critique; numerical scores are subjective editorial tools, never audience-performance guarantees.
 - Do not label anything Final/Approved without explicit user approval.
-- **Video title rule (added 2026-12-17):** Whenever writing a full story script, place a strong, publishable title at the very beginning, before the script body. This is the primary title intended to work both as the YouTube video title and as the thumbnail headline. Do not treat a temporary working/story topic label as sufficient by default; craft the title deliberately for audience interest, clarity and click appeal while staying truthful to the story. If useful, distinguish the proposed publishable title from the internal working title. The title is part of the script draft and remains open to user review unless explicitly approved.
+- **Video title and thumbnail copy rule (updated 2026-12-17):** When preparing a full story script for publication, include a proposed YouTube video title and a separate thumbnail text treatment at the very beginning of the draft. The thumbnail treatment must contain two distinct parts: (1) a short, bold main headline and (2) a supporting subtext that adds context, tension or curiosity without merely repeating the headline. Use the supplied channel examples as the reference pattern: prominent yellow headline plus smaller white supporting line. Treat these as writing/copy guidance only, not instructions to design the thumbnail. The YouTube video title may be more descriptive than the thumbnail headline. Keep all proposed title/headline/subtext copy open for user review unless explicitly approved. The current Story 01 title and thumbnail copy are proposals, not approved.
 - Use the mandatory Three-question Scene Admission Gate for every scene:
   1. Does it move the story forward?
   2. Does it reveal something new about a character, relationship, or emotion?
@@ -43,7 +43,7 @@ This document is the durable reference for collaboration preferences, approval b
 
 ## Story 01 — approval log
 
-**Title:** নব্বইয়ের দশকের স্কুল ছুটির পরের সেই বিকেল
+**Working title:** নব্বইয়ের দশকের স্কুল ছুটির পরের সেই বিকেল
 
 ### Explicitly approved foundation
 - Time period: 1998.
@@ -64,6 +64,9 @@ This document is the durable reference for collaboration preferences, approval b
 ### Still open / not approved
 - The proposed detailed ending involving everyone reaching home before Maghrib, with different departure reasons, remains a proposed direction unless explicitly approved separately.
 - Exact script details, dialogue beyond the approved hook, scene-level actions and final ending image remain open to script development and review.
+- Proposed YouTube title: “‘এক দানই খেলব’—শেষে সেই-ই বলল, ‘আরেকটা দান খেলি!’” — awaiting user review.
+- Proposed thumbnail headline: “আরেকটা দান খেলি!” — awaiting user review.
+- Supporting thumbnail subtext for Story 01 has not yet been proposed.
 - No full script has been approved.
 
 ## Current workflow state
@@ -72,5 +75,6 @@ This document is the durable reference for collaboration preferences, approval b
 - Hook 1 / Version A: approved.
 - Story Outline (six movements): approved.
 - Full Story Script — Draft 1: written and saved on 2026-12-17; **Awaiting User Review and Approval**. The draft is in `06-Full-Scripts/01-school-afternoon-script-draft-01.md`.
+- The YouTube title and thumbnail headline were added to the top of Draft 1 as proposals on 2026-12-17; supporting subtext still needs to be added.
 - **Next agreed step:** review Draft 1 against the mandatory scene gate, Smoke Test, Dryness Check and 500-point scorecard; revise before seeking final script approval.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
