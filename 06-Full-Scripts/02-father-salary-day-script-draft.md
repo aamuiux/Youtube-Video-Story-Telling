@@ -1,7 +1,7 @@
 # বাবা যখন মাসের বেতন পেতেন
-**Story 02 — Full Script Draft**
+**Story 02 — Full Script**
 
-**Status:** Draft for Review  
+**Status:** Approved by user on 2026-12-17  
 **সময়কাল:** ১৯৯৮  
 **প্রেক্ষাপট:** গ্রামঘেঁষা ছোট জনপদ, বাংলাদেশ  
 **ধরন:** নস্টালজিক, Memoir-style narration ও Cinematic storytelling  
