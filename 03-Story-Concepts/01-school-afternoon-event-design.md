@@ -35,6 +35,10 @@
 
 গল্পটি সরাসরি “আগের দিনগুলো সুন্দর ছিল” বলে বোঝাবে না। দৃশ্য, সংলাপ ও আচরণের মধ্য দিয়ে দর্শককে স্মৃতির অনুভূতিতে পৌঁছানোর লক্ষ্য থাকবে।
 
+### Narration principle — user agreed
+
+Narrator বারবার “আগের দিনগুলো কত সুন্দর ছিল” বা এ ধরনের সরাসরি নস্টালজিক মন্তব্য করবেন না। আবেগ ব্যাখ্যা করে চাপিয়ে না দিয়ে দৃশ্য, সংলাপ, চরিত্রের আচরণ, পরিবেশ ও ছোট ছোট ঘটনার মধ্য দিয়ে দর্শকের নিজের স্মৃতি জাগিয়ে তুলতে হবে। এই নির্দিষ্ট সৃজনশীল নীতিতে ব্যবহারকারী সম্মতি দিয়েছেন।
+
 ## 3. Proposed ending (awaiting approval)
 
 ব্যবহারকারীর প্রস্তাবিত সমাপ্তির ভাবনা:
@@ -119,4 +123,5 @@
 
 - Event direction C3: **Selected as development direction; not approved as final.**
 - Emotional Core C (শৈশবের স্বাধীনতা): **Selected as development direction; not approved as final.**
+- Narration principle (নস্টালজিয়া সরাসরি বলে না দিয়ে দৃশ্য ও আচরণে প্রকাশ): **User explicitly agreed to this specific creative principle.**
 - Ending direction (মাগরিবের আগে মায়ের ডাক/বাবার বকুনি/বন্ধুর সঙ্গে বাড়ি ফেরা): **User-proposed direction; awaiting explicit approval.**
