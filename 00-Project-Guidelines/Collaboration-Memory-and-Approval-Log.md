@@ -70,5 +70,6 @@ This document is the durable reference for collaboration preferences, approval b
 - Foundation: approved.
 - Hook 1 / Version A: approved.
 - Story Outline (six movements): approved.
-- **Next agreed step:** write the full 10–15 minute script, using the approved hook and outline as the controlling structure.
+- Full Story Script — Draft 1: written and saved on 2026-12-17; **Awaiting User Review and Approval**. The draft is in `06-Full-Scripts/01-school-afternoon-script-draft-01.md`.
+- **Next agreed step:** review Draft 1 against the mandatory scene gate, Smoke Test, Dryness Check and 500-point scorecard; revise before seeking final script approval.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
