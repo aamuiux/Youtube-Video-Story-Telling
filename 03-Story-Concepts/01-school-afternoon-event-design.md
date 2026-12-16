@@ -180,3 +180,46 @@ The previously agreed narration principle remains in force: do not repeatedly te
 - These approvals apply to the three Foundation decisions only; they do not constitute approval of the complete story, detailed event design, characters, outline or script.
 
 **Status:** Story Foundation decisions approved; Event Design refinement remains in progress.
+
+
+## 12. Event Design refinement — three candidate story engines
+
+These are candidate developments of the user-selected Event C3 ("আরেকটু খেলি, তারপর বাড়ি যাব"). They are proposals only; no option has been selected or approved yet.
+
+### C3-A — গোল্লাছুটের শেষ দান
+After school, a group of friends stop to play গোল্লাছুট. They agree to play one round before going home, but as the game becomes enjoyable, nobody wants to stop. One child says, "এই দানটা শেষ হোক, তারপর যাব"; when the round ends, another asks for one more turn. The team dynamic and unfinished game create the central tension.
+- Potential strengths: group interaction, playful negotiation, mild disagreement, natural repetition of "one last round", and an organic way for time to pass.
+- Editorial Smoke Test: 89/100.
+- Editorial Dryness Check: 12/50.
+
+### C3-B — ক্রিকেট ম্যাচের অমীমাংসিত সিদ্ধান্ত
+A group of friends play an informal cricket match in an open space. A disputed catch creates a friendly argument about whether a player is out. They decide to play again to settle it, but one child's family calls him home before the game is resolved.
+- Potential strengths: lively dialogue, friendly competition, improvised rules and a clear unresolved result.
+- Editorial Smoke Test: 85/100.
+- Editorial Dryness Check: 15/50.
+
+### C3-C — হারিয়ে যাওয়া গুলির খোঁজে
+Friends stop to play marbles after school. A marble goes missing in nearby grass during the last round. The children search together, with conversation and teasing continuing as the afternoon passes. Family calls gradually draw them home.
+- Potential strengths: a small concrete objective, shared search, close-up visual details and a gentle transition toward evening.
+- Editorial Smoke Test: 81/100.
+- Editorial Dryness Check: 17/50.
+
+### Comparative editorial assessment
+Scores are subjective editorial judgements, not empirical audience-retention data.
+
+| Criterion | C3-A | C3-B | C3-C |
+|---|---:|---:|---:|
+| Story-driving potential | 90 | 85 | 80 |
+| Childhood-freedom atmosphere | 92 | 85 | 88 |
+| Character interaction potential | 88 | 87 | 80 |
+| Naturalness / plausibility | 87 | 85 | 84 |
+| Smoke Test | 89/100 | 85/100 | 81/100 |
+| Dryness Check | 12/50 | 15/50 | 17/50 |
+
+**Assistant's tentative recommendation:** C3-A, গোল্লাছুটের শেষ দান. Its "one more round" rhythm fits the selected event direction, allows several children to reveal their personalities through play, and can move naturally toward the evening calls and gradual emptying of the play area. The game should drive the story without turning into an explanation of its rules.
+
+### Status and approval boundary
+- All three candidate story engines: Draft — Awaiting User Selection.
+- C3-A is an assistant recommendation only, not selected or approved.
+- No characters, relationships, detailed sequence, or final ending have been approved by this section.
+- Local game familiarity must be checked against the chosen fictional settlement and the children's age/group; do not present one game's popularity as universal across Bangladesh.
