@@ -557,3 +557,100 @@ If the user accepts this event-flow direction, develop the character roles and r
 - No second game scene: deliberate editorial choice for this draft, not a permanent ban.
 - All beats remain subject to the mandatory three-question gate and the full critical scorecard.
 - No story content is Final or Approved by this section.
+
+
+## 20. Character Design — lean three-child core cast
+
+**Status:** Draft — Awaiting User Review. Character roles are proposed, not approved. No final names, exact ages, visual designs or dialogue are locked.
+
+### Design principle
+
+Keep the cast deliberately small. The story is about one shared afternoon and one central game, so it does not need a large group of individually introduced children. Use **three core child characters** with distinct but believable attitudes toward going home. Other children may be present as part of the wider group, but should not receive separate character arcs unless a later scene passes the three-question gate.
+
+**Provisional age range:** around 10–12 years old (upper primary age). This is a working recommendation only; confirm against the chosen school context and local authenticity research before finalizing.
+
+### Character A — the child who keeps saying they should go home
+
+**Narrative role:** Main point-of-view anchor / emotional bridge.
+
+- Starts the afternoon with a practical reason to get home on time: a family instruction or the knowledge that they are expected home before evening. Do not add a heavy family subplot.
+- Initially says they can only stay for one round.
+- Becomes absorbed in the game and is later the one who suggests extending the play, revealing the contradiction between intention and desire.
+- When the group begins to thin, this child is among the last to accept that the afternoon is over.
+- Their small change is not a dramatic transformation; it is the recognisable experience of losing track of time while playing with friends.
+
+**Personality:** Responsible enough to remember the time, but playful and easily drawn into the moment. Not a scold or a perfect child.
+
+**Story function:** Makes the central "আরেকটু খেলি" contradiction visible. Audience can follow the afternoon through this child's shifting decision.
+
+### Character B — the child who asks for one more round
+
+**Narrative role:** Instigator / social energy.
+
+- Is the first to suggest stopping to play, or the first to ask for another round after the supposed last one.
+- Uses quick, natural persuasion rather than a long speech: "আরেকটা দান, তারপর যাই".
+- Enjoys the group and the game, but should not be a one-note troublemaker.
+- When someone actually has to leave, this child briefly tries to keep the group together, then accepts the change.
+
+**Personality:** Spontaneous, playful, persuasive, quick to react. Can be competitive, but not mean.
+
+**Story function:** Keeps the central event moving and gives the recurring "last round" idea a natural human source.
+
+### Character C — the child who notices the group changing
+
+**Narrative role:** Quiet counterweight / relationship reveal.
+
+- Participates fully in the game, but is more observant than the other two.
+- Notices a friend being called home or that the group is getting smaller.
+- Does not explain the emotion; a small action or short line can reveal it (for example, waiting for a friend to finish, gathering a bag, or asking whether they will meet tomorrow).
+- May be the first to leave, or may walk home with Character A. The exact choice remains open until the outline is tested.
+
+**Personality:** Steady, warm, observant, with a quiet sense of humour. Avoid making this child merely "the sensible one".
+
+**Story function:** Makes the gradual ending feel personal without adding another conflict or subplot.
+
+### Relationship map
+
+- **A ↔ B:** Friendly push-and-pull. A says they should go; B persuades them to stay. Later A also asks for another round, reversing the dynamic. This reversal is the clearest small character change.
+- **A ↔ C:** Comfortable friendship. C notices when A is torn between the promise to go home and the wish to stay. Their shared walk or brief exchange can carry the ending if it passes the scene gate.
+- **B ↔ C:** Familiar playmates. C can gently puncture B's overconfidence or tease them after a disputed moment; keep this light and specific, not a separate subplot.
+- **The trio:** They do not need to announce that they are close friends. Shared shorthand, unfinished sentences, familiar teasing and effortless coordination should establish their history.
+
+### Off-screen family presence
+
+Family members do not need to become full supporting characters in this story. A mother's call, a remembered instruction, or a father's warning can be heard or recalled briefly. The focus remains on the children and their response. Avoid staging several separate parental scenes that repeat the same function.
+
+### Character admission test
+
+Each proposed character must justify their presence:
+- Character A: moves the story through the change from "I have to go" to "one more round"; reveals the central contradiction; removing A would remove the story's emotional anchor.
+- Character B: initiates or renews the decision to keep playing; reveals playful persuasion and friendship; removing B would weaken the recurring event engine.
+- Character C: makes the group relationship and gradual separation visible; reveals the quieter emotional side of the afternoon; removing C would reduce the story's relational texture and make the ending more abrupt.
+
+All three currently pass as **provisional roles**, but their exact actions must be tested scene by scene. If Character C's role cannot be made essential in the outline, merge the function into A or B rather than retaining a redundant third character. This is an explicit safeguard against cast bloat.
+
+### Visual and dialogue differentiation — initial direction
+
+- A: reacts first to time/home reminders; facial expressions shift from hesitation to absorption.
+- B: moves and speaks quickly; playful confidence, short persuasive lines.
+- C: uses fewer words; reactions and small actions carry more meaning.
+- Avoid exaggerated cartoon stereotypes, gender-coded game roles, or assigning personality solely through appearance.
+- Clothing, hairstyle, school bag, footwear and other period details will be developed after the school type and local setting are grounded.
+
+### Character-level three-question gate
+
+No character receives a scene simply to introduce them. Every appearance must:
+1. Move the event forward;
+2. Reveal a new character, relationship or emotional detail;
+3. Cause a meaningful loss if removed.
+
+If a character does not pass this test across the outline, reduce or merge the role.
+
+### Open decisions / approval boundary
+
+- Three-child core cast: assistant's proposed lean structure, awaiting user review.
+- Character A/B/C roles and relationship map: draft, not approved.
+- Provisional age range 10–12: recommendation only, not approved.
+- Names, gender, exact school class, family circumstances, appearance, clothing and speech patterns: not yet selected.
+- No character design should be treated as final until the user explicitly approves the direction.
+- Next work after review: test whether all three roles are essential, then build a concise character relationship map and visual design notes before the story outline.
