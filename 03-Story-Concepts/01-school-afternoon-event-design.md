@@ -223,3 +223,16 @@ Scores are subjective editorial judgements, not empirical audience-retention dat
 - C3-A is an assistant recommendation only, not selected or approved.
 - No characters, relationships, detailed sequence, or final ending have been approved by this section.
 - Local game familiarity must be checked against the chosen fictional settlement and the children's age/group; do not present one game's popularity as universal across Bangladesh.
+
+
+## 13. User response to Event C3-A
+
+The user responded that "গোল্লাছুটের শেষ দান" feels more triggering / evocative to them ("হুম, গললা ছুটের শেষ দিনটা বেশি ট্রিগার করে আমার মনে হয়।").
+
+Interpretation: this is a positive preference signal for C3-A and indicates it resonates more strongly than the other candidate concepts. It is not yet an unambiguous explicit instruction to lock or approve the full Event Design. Treat C3-A as the leading development direction, not as final/approved. Continue refining it and seek explicit approval before marking the event approved.
+
+Potential narrative rhythm to explore:
+- The children say this is the last round, but when it ends another child asks for one more turn.
+- The game itself and children's playful negotiations carry the scene forward.
+- Family calls and the approaching evening gradually make it harder to continue.
+This is a development possibility, not an approved sequence or ending.
