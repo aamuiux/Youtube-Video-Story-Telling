@@ -31,7 +31,8 @@ This document is the durable reference for collaboration preferences, approval b
 - A story must feel like one continuous narrative, not a catalogue or montage of nostalgic objects/games.
 - Provide honest editorial critique; numerical scores are subjective editorial tools, never audience-performance guarantees.
 - Do not label anything Final/Approved without explicit user approval.
-- **Video title and thumbnail copy rule (updated 2026-12-17):** When preparing a full story script for publication, include a proposed YouTube video title and a separate thumbnail text treatment at the very beginning of the draft. The thumbnail treatment must contain two distinct parts: (1) a short, bold main headline and (2) a supporting subtext that adds context or emotional connection without merely repeating the headline or manufacturing a curiosity gap. Match the supplied channel examples: simple, conversational, event-specific Bengali; a concise headline and a supporting line that adds a concrete detail or emotional context. Avoid overly poetic, abstract or generic nostalgia phrases. Treat these as writing/copy guidance only, not instructions to design the thumbnail. Keep all proposed title/headline/subtext copy open for user review unless explicitly approved. Story 01 current title and subtitle are user-selected preferences, not yet explicit final approval.
+- **Video title and thumbnail copy rule (updated 2026-12-17):** At the beginning of every full story script, include a proposed YouTube video title, thumbnail headline, and thumbnail subtext. The thumbnail copy should follow the supplied reference examples: simple, conversational, event-specific Bengali; a concise headline and a supporting line that adds context or emotional connection without repeating the headline or manufacturing a curiosity gap. Avoid overly poetic, abstract or generic nostalgia phrases. Keep proposed copy open for review until explicitly approved.
+- **Background music prompt rule (added 2026-12-17):** At the end of every story's Markdown script file, add a separate “Background Music Generation Prompt” section. Write a ready-to-use original instrumental music prompt suitable for Google Flow Music or Suno AI, tailored to that story's setting, emotional arc, pacing and narration. Include appropriate mood, instrumentation, progression and exclusions (e.g. no vocals/lyrics when instrumental is intended). The music must support, not compete with, Bengali narration. Do not imitate existing songs or artists. This is a production prompt only; do not generate the audio unless the user explicitly asks.
 - Use the mandatory Three-question Scene Admission Gate for every scene:
   1. Does it move the story forward?
   2. Does it reveal something new about a character, relationship, or emotion?
@@ -64,11 +65,9 @@ This document is the durable reference for collaboration preferences, approval b
 ### Still open / not approved
 - The proposed detailed ending involving everyone reaching home before Maghrib, with different departure reasons, remains a proposed direction unless explicitly approved separately.
 - Exact script details, dialogue beyond the approved hook, scene-level actions and final ending image remain open to script development and review.
-- YouTube title preference: “স্কুল ছুটির পরের সেই বিকেল” — user said it is right for now.
-- Thumbnail headline preference: “স্কুল ছুটির পরের সেই বিকেল”.
-- Thumbnail subtext preference: “এক দান শেষ, তারপর আরেক দানের বায়না!”
-- These are selected copy preferences; do not record as explicitly approved until user says so.
-- No full script has been approved.
+- YouTube title: “স্কুল ছুটির পরের সেই বিকেল”.
+- Thumbnail headline: “স্কুল ছুটির পরের সেই বিকেল”.
+- Thumbnail subtext: “এক দান শেষ, তারপর আরেক দানের বায়না!”. User selected this copy and then explicitly approved the complete script.
 
 ## Current workflow state
 
@@ -76,6 +75,7 @@ This document is the durable reference for collaboration preferences, approval b
 - Hook 1 / Version A: approved.
 - Story Outline (six movements): approved.
 - Full Story Script — **Approved by User on 2026-12-17**. Saved as `06-Full-Scripts/01-school-afternoon-script-approved.md`. The superseded Draft 1 filename was removed after the approved copy was created.
+- Background Music Generation Prompt added to the end of the approved script on 2026-12-17. This is a supplementary production section and does not change the approved story narrative.
 - Approved publication copy: YouTube Title “স্কুল ছুটির পরের সেই বিকেল”; Thumbnail Headline “স্কুল ছুটির পরের সেই বিকেল”; Thumbnail Subtext “এক দান শেষ, তারপর আরেক দানের বায়না!”
 - Story 01 is approved and closed. Do not revise its approved script unless the user explicitly requests a revision.
 - **Next story in the publishing calendar:** Story 02 — “বাবা যখন মাসের বেতন পেতেন”. Start a new story workflow and inspect the existing repository research/notes before proposing anything.
