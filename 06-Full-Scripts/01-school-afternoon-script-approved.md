@@ -254,7 +254,24 @@
 
 ---
 
-**স্ক্রিপ্ট সমাপ্ত — Draft 1**
+## Background Music Generation Prompt
+
+**ব্যবহার:** এই গল্পের ভয়েসওভারের নিচে ব্যবহারের জন্য একটি instrumental background score। গানটি যেন গল্পের সংলাপ ও narration-কে ঢেকে না ফেলে।
+
+**Music Prompt (Google Flow Music / Suno AI):**
+
+Create an original, instrumental background music track for a nostalgic Bengali storytelling video set in a rural Bangladeshi village in the late 1990s, just after school dismissal. The mood should feel warm, playful, innocent, and gently nostalgic — like childhood friends gathering in an open field for one more round of a game before going home. Use soft acoustic guitar or mellow plucked strings, light bamboo-flute phrases, delicate hand percussion, and a subtle warm melodic texture. Begin with a light, curious, cheerful feeling; let the middle carry a little more playful movement and youthful energy; gradually soften toward a tender, reflective ending as the afternoon fades and the children head home. Keep the arrangement minimal, organic, and emotionally understated. No vocals, no lyrics, no dramatic orchestral swell, no heavy drums, and no overly sad or sentimental melody. Leave plenty of space for Bengali narration; keep the music gentle and unobtrusive. Compose an original melody, not an imitation of any existing song or artist.
+
+**Suggested structure:**  
+- Opening: light, playful afternoon atmosphere.
+- Middle: gentle rhythmic lift to support the Gol্লাছুট play.
+- Ending: gradually calmer, warm and reflective as the field empties.
+
+**Production note:** ভয়েসওভারের নিচে মিউজিকের ভলিউম কম রাখবে। সংলাপ বা গুরুত্বপূর্ণ আবেগের মুহূর্তে মিউজিক যেন মনোযোগ কেড়ে না নেয়।
+
+---
+
+**স্ক্রিপ্ট সমাপ্ত — Approved Version 1**
 
 ## Draft Review Notes
 
