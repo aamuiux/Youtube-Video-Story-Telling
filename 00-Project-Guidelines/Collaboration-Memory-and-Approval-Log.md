@@ -89,7 +89,7 @@ The user reframed this as a three-part family-through-time series, not three sep
 - The three episodes should connect as one larger family story, but each must also be emotionally and narratively understandable on its own.
 - The ending of the third episode should leave a gentle emotional invitation to spend time with one's parents, not merely sadness.
 
-### Episode 1 — Story Foundation draft and latest direction
+### Episode 1 — Story Foundation and Event Design
 
 - **Status:** Explicitly approved by user on 2026-12-17. Approved foundation file: `02-Story-Foundations/03-mayer-hater-ranna-episode-1-foundation-draft.md`.
 - **Family structure proposed by user:** father, mother, older son and younger daughter. The user wants the brother-sister relationship developed consistently across all three episodes: teasing, affection, sharing, the sister waiting or making small sacrifices for her brother, and the brother doing the same for her.
@@ -98,6 +98,13 @@ The user reframed this as a three-part family-through-time series, not three sep
 - **Editorial direction affirmed by user:** avoid a disconnected collection of pleasant family moments. Reveal family relationships and daily life organically through a coherent event and purposeful scenes. The user values the editorial risk assessment and wants storytelling quality given close attention.
 - User explicitly confirmed on 2026-12-17 that they had already reviewed and approved the Story Foundation. Event Design is now the next stage; do not jump to hooks or outlines.
 - **Broad timeline explicitly agreed by user on 2026-12-17:** Episode 1: 1998–2000; Episode 2: 2008–2015; Episode 3: 2026. Exact scene dates and continuity details remain open.
+
+### Event Design approval (2026-12-17)
+
+- **Concept B — “ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না” — explicitly approved by the user.** The younger sister waits to eat until her older brother returns; a small, believable exchange reveals their sibling bond; the mother has been serving and eats later.
+- Concepts A and C were considered but not selected.
+- Approval is limited to the event direction. Detailed beats/scenes, hook, outline and full script remain unapproved and must be developed incrementally.
+- Event Design file: `03-Story-Concepts/03-mayer-hater-ranna-episode-1-event-design-draft.md`.
 
 ## Current workflow state
 
