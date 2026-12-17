@@ -2,7 +2,7 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Episode:** যখন সবাই একসঙ্গে খেতে বসত  
-**Status:** Draft · Awaiting user selection and approval  
+**Status:** Hook B selected by user · Awaiting explicit approval  
 **Hook target:** First 20 seconds  
 **Based on:** Approved Story Foundation, Event Design, Detailed Event Development and Story Outline
 
@@ -115,6 +115,8 @@ Subjective editorial assessment, out of 50. These scores estimate craft qualitie
 
 **Editorial preference: Hook B, narrowly.** It introduces the family meal through a concrete image and lets the sister's decision emerge naturally. Hook A is equally strong if a more direct opening is preferred.
 
-## Approval boundary and next step
+## User selection and approval boundary
 
-These are three draft options, not approved copy. The user should select one or request revisions. Once a hook is explicitly approved, proceed to the full script stage. Do not treat the editorial recommendation as user approval.
+**User selection (2026-12-17): Hook B — “একটা প্লেট এখনো পড়ে আছে”.** The user said Hook B appealed to them more and that they were in favour of it. This records the selected direction; it is not yet recorded as explicit final approval of the exact narration copy.
+
+**Next step:** Present Hook B as the selected version and obtain explicit approval of its exact wording before proceeding to the full script. Do not treat selection alone as final approval.
