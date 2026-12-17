@@ -2,7 +2,7 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Episode working title:** বড় হয়ে যাওয়ার দিনগুলো  
-**Status:** Draft for user review  
+**Status:** Approved by user on 2026-12-17  
 **Last updated:** 2026-12-17
 
 ## Series context
@@ -73,4 +73,4 @@ These are intentionally open. They should be resolved through Event Design and c
 
 ## Next step
 
-After the user approves this foundation, develop at least three distinct Event Design concepts for comparison. Do not proceed to Hook Development, Outline or Full Script before Event Design is reviewed and approved.
+The Story Foundation was approved by the user on 2026-12-17. The next stage is Event Design: develop at least three distinct concepts for comparison. Do not proceed to Hook Development, Outline or Full Script before Event Design is reviewed and approved.
