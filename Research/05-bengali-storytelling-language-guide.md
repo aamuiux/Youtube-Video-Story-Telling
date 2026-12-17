@@ -1,67 +1,82 @@
 # Bengali Storytelling Language Guide — Working Standard
 
-**Status:** Editorial language standard; applies to all new scripts and revisions unless the user changes it.
-**Reference:** User-supplied Bulbul Islam channel and benchmark PDF. This guide extracts broad language characteristics; it does not reproduce any creator's distinctive wording or scripts.
+**Status:** Mandatory editorial language standard; applies to every new script and every revision unless the user explicitly changes it.  
+**Primary reference:** Story 01, “নব্বইয়ের দশকের স্কুল ছুটির পরের সেই বিকেল” — its approved spoken, regionally inflected storytelling voice.  
+**Secondary reference:** User-supplied Bulbul Islam channel and benchmark PDF. Use broad language characteristics only; never copy a creator's distinctive wording or scripts.
 
-## What was missing
-Earlier scripts leaned too far toward polished, literary, standard Bengali. The target is spoken Bangladeshi storytelling with a rural/social texture: easy to hear, easy to narrate, conversational, and emotionally direct.
+## 1. Core rule: Story 01-এর মতো আঞ্চলিক কথ্য ভাষা
 
-## Reference signals observed
-Public channel titles use colloquial and regionally marked forms such as “কইলো”, “কইতাম”, “চাইর”, “আইজ”, “থেইকা”, “মাইনসের”, “পোলা”, “বইন”, alongside everyday family terms such as “আম্মা” and “আব্বা”. These are useful signals of register, not a licence to scatter dialect words randomly. Title-level evidence alone does not establish the exact spoken dialect of every video.
+এই চ্যানেলের গল্প শুদ্ধ চলিত, বইয়ের বাংলা, প্রমিত সংবাদপাঠের ভাষা বা সাহিত্যিক গদ্যে লেখা যাবে না। গল্পের ন্যারেশন এবং সংলাপ—দুটোই স্বাভাবিক বাংলাদেশি আঞ্চলিক কথ্য বাংলায় হবে।
 
-## Our language target
-- Use natural, spoken Bangladeshi Bengali, not literary prose or formal broadcast Bengali.
-- Keep narration conversational and oral, as if a skilled local storyteller is telling the incident to listeners.
-- Give dialogue a stronger rural/colloquial flavour than narration.
-- Use regional markers selectively and consistently: choose forms that fit the fictional locality, speaker, age and relationship.
-- Prefer short, breathable sentences, familiar verbs, everyday expressions, direct questions, small reactions and natural interruptions.
-- Use concrete everyday words and locally plausible forms of address.
-- Let characters sound different: elders, parents, children, neighbours and young adults should not all speak in the same register.
-- Preserve clarity for listeners across Bangladesh. Do not make every sentence heavily dialectal or difficult to understand.
-- Keep emotional moments restrained and human; avoid literary metaphors, ornate adjectives, preachy summaries and artificial “গ্রাম্য” caricature.
+Story 01-এর মতো ভাষা মানে শুধু সংলাপে “কইল”, “অহন”, “হইবো” বসানো না। বাক্যের গঠন, ক্রিয়ার ব্যবহার, শব্দের নির্বাচন, কথার ছন্দ—সব মিলিয়ে যেন একজন মানুষ নিজের এলাকার স্বাভাবিক ভাষায় গল্পটা বলতেছে, এমন শোনাতে হবে।
 
+## 2. Narration and dialogue
 
-## Narrator voice: spoken language, not formal “শুদ্ধ ভাষা”
-- The narrator follows the same spoken-Bengali language standard as the characters. Do not switch into formal, textbook, literary or broadcast-style “শুদ্ধ বাংলা” just because a line is narration.
-- Narration should sound like a person naturally telling the story aloud to familiar listeners. Use everyday spoken sentence structures and natural verb forms; it must be voice-friendly, not essay-like.
-- Dialogue may carry a little more local flavour, but narration must not become formal standard Bengali. Keep both in the same overall spoken register.
-- Keep the user's preferred balance: do not force every word into dialect. For example, a natural line can be “এতদিন তো এই দিক দিয়েই সবাই যাতায়াত করছে। অহন আবার সমস্যা কী?” Preserve familiar phrases such as “এই দিক দিয়েই” when that is how a person would naturally say it.
-- When choosing between a polished written sentence and a natural spoken sentence, prefer the natural spoken one, while keeping the meaning immediately clear to listeners across Bangladesh.
+- ন্যারেশনও আঞ্চলিক কথ্য রীতিতে লিখতে হবে। ন্যারেশন শুরু হলেই “ছিল”, “করল”, “বলল”, “হয়ে গেল”, “দেখতে পেল” ধরনের বইয়ের/প্রমিত গদ্যে ফিরে যাওয়া যাবে না, যদি ওই বাক্যে স্বাভাবিক কথ্য রূপ বেশি মানায়।
+- সংলাপে চরিত্রের বয়স, সম্পর্ক, এলাকা ও পরিস্থিতি অনুযায়ী আঞ্চলিক টান থাকবে।
+- ন্যারেশন ও সংলাপের ভাষা একই বৃহত্তর কথ্য জগতের মধ্যে থাকবে; ন্যারেশন একটু সহজবোধ্য হতে পারে, কিন্তু শুদ্ধ চলিত হবে না।
+- আঞ্চলিকতা যেন স্বাভাবিক হয়, অভিনয় করা বা কার্টুনের মতো “গ্রাম্য” না শোনায়।
+- পুরো গল্পে কথ্য স্বর ধরে রাখতে হবে; শুধু প্রথম দৃশ্য বা সংলাপের কয়েকটি লাইনে নয়।
 
-## Dialect consistency rules
-1. Do not mix incompatible regional forms just to sound rural.
-2. Select a plausible speech register for the fictional setting before drafting. If the exact district is unspecified, use broadly understandable Bangladeshi colloquial Bengali with a light rural inflection; do not falsely label it as a specific district dialect.
-3. Use dialect markers where a real speaker would naturally use them, especially dialogue, not mechanically in every line.
-4. Narration may be slightly more widely understandable than dialogue, but must still sound spoken rather than literary.
-5. Do not convert every standard word into a dialect spelling. Rhythm and sentence construction matter as much as vocabulary.
-6. Read every dialogue aloud mentally; rewrite lines that sound like written essays or staged theatre.
+## 3. Regional register and consistency
 
-## Before/after calibration examples (original examples, not quotations)
-**Too polished:** “মা রান্না শেষ করে উঠোনের দিকে তাকালেন। তাঁর মনে হলো, ছেলেটি এখনও বাড়ি ফেরেনি।”
+- গল্পের কাল্পনিক এলাকার জন্য একটি broadly understandable Bangladeshi rural/জনপদ কথ্য রেজিস্টার বেছে নাও।
+- নির্দিষ্ট জেলা/উপজেলা ঠিক না থাকলে কোনো নির্দিষ্ট জেলার উপভাষা বলে দাবি করবে না। সহজবোধ্য আঞ্চলিক কথ্য রূপ ব্যবহার করবে।
+- “কইল/কইলো”, “কইরা”, “হইছে”, “হইল/হইলো”, “হইবো”, “আছিলো”, “নাই”, “নিয়া/নিয়া”, “থেইকা”, “অহন”, “লগে”, “ক্যান”, “যাইতেছে/করতেছে”—এ ধরনের রূপ প্রয়োজনমতো ব্যবহার করা যায়। একই গল্পে উচ্চারণ ও রূপের ধারাবাহিকতা রাখতে হবে।
+- “আইজ”, “চাইর”, “পোলা”, “বইন” ইত্যাদি শব্দ শুধু তখনই ব্যবহার করবে, যখন চরিত্র ও এলাকার ভাষায় স্বাভাবিকভাবে মানায়। আঞ্চলিক শব্দের তালিকা পূরণ করার জন্য জোর করে ঢোকাবে না।
+- এক অঞ্চলের অসামঞ্জস্যপূর্ণ শব্দ আরেক অঞ্চলের ক্রিয়ার সঙ্গে এলোমেলোভাবে মেশাবে না।
+- “আব্বা”, “আম্মা”, “চাচা”, “খালা” ইত্যাদি পরিচিত সম্বোধন চরিত্রের সম্পর্ক অনুযায়ী ব্যবহার করবে।
 
-**Target direction:** “রান্না শেষ কইরা মা উঠানের দিকে তাকাইলেন। ছেলেটা এখনও বাড়ি ফেরে নাই। তিনি আবার দরজার দিকে চাইয়া রইলেন।”
+## 4. Sentence rhythm and spoken naturalness
 
-**Too formal dialogue:** “তুমি এখনও বাড়ি ফেরোনি কেন? তোমার জন্য সবাই অপেক্ষা করছে।”
+- ছোট, শ্বাস নেওয়ার মতো বাক্য লিখবে।
+- কথার মধ্যে স্বাভাবিক থামা, প্রশ্ন, ছোট প্রতিক্রিয়া ও অসমাপ্ত বাক্য থাকতে পারে।
+- কথ্য ভাষায় মানুষ যেভাবে বাক্য সাজায়, সেভাবেই লিখবে; ইংরেজি বা প্রমিত লিখিত বাক্যের কাঠামো বাংলায় বসাবে না।
+- অকারণে একই তথ্য বারবার বলবে না।
+- আবেগ বোঝাতে ভারী উপমা, সাজানো সাহিত্যিক বাক্য, অতিরিক্ত বিশেষণ বা নীতিকথা ব্যবহার করবে না।
+- “যখন polished written sentence আর natural spoken sentence-এর মধ্যে বেছে নিতে হবে, natural spoken sentence-টাই নেবে”—তবে অর্থ যেন সহজে বোঝা যায়।
 
-**Target direction:** “কিরে, এখনও বাড়ি আসস নাই? তোর লাইগা সবাই বইসা আছে!”
+## 5. Calibration examples
 
-These are calibration examples only. Adapt vocabulary and grammar to each character and locality; do not reuse them mechanically.
+নিচের উদাহরণগুলো নতুন করে তৈরি করা ভাষার নমুনা; এগুলো যান্ত্রিকভাবে কপি করার জন্য নয়।
 
+**বইয়ের/শুদ্ধ চলিত রূপ:**  
+“মা রান্না শেষ করে উঠোনের দিকে তাকালেন। তাঁর মনে হলো, ছেলেটি এখনও বাড়ি ফেরেনি।”
 
-## ElevenLabs / text-to-speech spelling
-- Write the spoken form that should be heard, not only the compact conventional spelling. For example, use **“আছিলো”**, not “আছিল”, when the intended narration is “আছিলো”.
-- Apply the same pronunciation check to similar verb endings throughout the script. If the intended spoken sound is “ছিলো”, “হইলো” or “হইবো”, write that form consistently rather than leaving a spelling that may be read differently by the voice model.
-- Do not mechanically change every verb into dialect. Preserve the user's balanced spoken-Bengali style; make a spelling change only when it reflects the intended pronunciation.
-- Before exporting narration text, scan the entire script for shortened forms that ElevenLabs may pronounce differently from the intended delivery, then read the lines aloud once more.
+**কথ্য আঞ্চলিক দিক:**  
+“রান্না শেষ কইরা মা উঠানের দিকে তাকাইলেন। ছেলেটা এখনও বাড়ি ফেরে নাই। তিনি আবার দরজার দিকে চাইয়া রইলেন।”
 
-## Script-level language QA gate
-Before saving any new or revised script, check:
-- Does it sound natural when read aloud?
-- Is the narration conversational rather than literary?
-- Do dialogues carry believable local speech without becoming parody?
-- Are dialect forms internally consistent?
-- Do age, relationship and situation affect how each person speaks?
-- Can a listener from outside the fictional locality still follow the story?
-- Have formal/literary constructions been replaced where everyday speech would be more natural?
+**বইয়ের/শুদ্ধ চলিত সংলাপ:**  
+“তুমি এখনও বাড়ি ফেরোনি কেন? তোমার জন্য সবাই অপেক্ষা করছে।”
 
-If the answer to any item is no, revise before scoring the script. Language quality is part of authenticity, dialogue quality, pacing and narration review; it does not replace the 480/500 overall threshold or 48/50 hook threshold.
+**কথ্য আঞ্চলিক সংলাপ:**  
+“কিরে, এখনও বাড়ি আসস নাই? তোর লাইগা সবাই বইসা আছে!”
+
+**গুরুত্বপূর্ণ:** প্রতিটি চরিত্রকে একইভাবে কথা বলাবে না। বয়স্ক মানুষ, মা, কিশোর, শহরে থাকা তরুণ—সবার কথায় স্বাভাবিক পার্থক্য থাকবে।
+
+## 6. ElevenLabs / text-to-speech spelling
+
+- যে উচ্চারণ শোনাতে চাও, বানানেও সম্ভব হলে সেই উচ্চারণের কাছাকাছি রূপ রাখবে।
+- প্রয়োজনমতো “আছিলো”, “হইলো”, “হইবো”, “নিয়া”, “কইরা” ব্যবহার করবে।
+- সব ক্রিয়া যান্ত্রিকভাবে আঞ্চলিক বানাবে না। যে রূপে স্বাভাবিক শোনায়, সেটাই রাখবে।
+- পুরো স্ক্রিপ্ট একবার জোরে পড়ার মতো করে যাচাই করবে। ElevenLabs কোনো শব্দ ভুলভাবে পড়তে পারে মনে হলে বানান বা বাক্যগঠন ঠিক করবে।
+- একই শব্দের উচ্চারণ-রূপ গল্পের ভেতরে অকারণে বদলাবে না।
+
+## 7. Mandatory language QA gate
+
+স্ক্রিপ্ট জমা দেওয়ার আগে প্রতিটি দৃশ্য ও ন্যারেশন আলাদা করে পড়ে দেখবে:
+
+- ন্যারেশন কি Story 01-এর মতো কথ্য আঞ্চলিক স্বরে আছে?
+- কোনো অংশ কি হঠাৎ শুদ্ধ চলিত বা বইয়ের ভাষায় চলে গেছে?
+- সংলাপ কি মুখে বললে স্বাভাবিক শোনায়?
+- আঞ্চলিক শব্দ ও ক্রিয়ার রূপ কি ধারাবাহিক?
+- চরিত্রভেদে ভাষার পার্থক্য কি বিশ্বাসযোগ্য?
+- এলাকার বাইরে বাংলাদেশের শ্রোতারাও কি অর্থ বুঝতে পারবেন?
+- ElevenLabs-এ কাঙ্ক্ষিত উচ্চারণ পাওয়ার মতো বানান আছে?
+- কোনো বাক্য কি শুধু সুন্দর দেখানোর জন্য লেখা, কিন্তু মুখে স্বাভাবিক শোনায় না?
+
+যেকোনো প্রশ্নের উত্তর “না” হলে স্ক্রিপ্ট স্কোর করার আগে সংশোধন করতে হবে। ভাষার QA পাস না করলে 500-point scorecard-এ উচ্চ নম্বর দেওয়া যাবে না।
+
+## 8. Final editorial principle
+
+এই চ্যানেলের ভাষা হবে **সহজ, স্বাভাবিক, আঞ্চলিক কথ্য বাংলা**—শুদ্ধ চলিত বা সাহিত্যিক বাংলা নয়। Story 01 হলো ভাষার প্রধান benchmark। নতুন গল্পের বিষয়, সময় ও চরিত্র বদলাতে পারে; কিন্তু গল্প বলার মুখের ভাষার স্বর যেন না বদলায়।
