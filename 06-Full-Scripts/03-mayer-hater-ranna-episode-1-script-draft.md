@@ -1,15 +1,16 @@
-# YouTube Title & Thumbnail Copy — Draft for Review
+# YouTube Title & Thumbnail Copy — Approved
 
 **প্রস্তাবিত YouTube Video Title:**  
 মায়ের হাতের রান্না | যখন সবাই একসঙ্গে খেতে বসত
 
-**প্রস্তাবিত Thumbnail Headline:**  
-মায়ের হাতের রান্না
+**Thumbnail Headline — APPROVED:**  
+মায়ের হাতের রান্না, পরিবারের সবাই
 
-**প্রস্তাবিত Thumbnail Subtext:**  
+**Thumbnail Subtext — APPROVED:**  
 ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না!
 
-**Status:** Full Script Draft · Awaiting user review  
+**Thumbnail Copy Status:** Approved by user on 2026-12-17  
+**Full Script Status:** Draft · Awaiting user review  
 **Series:** মায়ের হাতের রান্না  
 **Episode:** 1 of 3
 
