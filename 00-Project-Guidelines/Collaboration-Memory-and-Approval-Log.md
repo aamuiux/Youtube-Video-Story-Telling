@@ -181,3 +181,15 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Updated script: `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md`.
 - Revised editorial score: **455/500** (previous 397/500). Revised dimensions: Hook 46, Concept 47, Character 45, Event/Conflict 45, Emotional Depth 46, Curiosity/Retention 45, Dialogue 45, Pacing 45, Authenticity/Language 44, Ending/Payoff 47.
 - **Status: HOLD — awaiting user review; not approved.** The score is an editorial assessment, not a performance guarantee. Do not mark approved until the user explicitly approves the full script.
+
+
+### Episode 2 — third full-script editorial revision (2026-12-17)
+
+- User clarified that no single line or specific issue prompted the request; the script felt solid but needed another independent editorial pass. User explicitly delegated the judgment: remove artificial or weak parts and make the story genuinely meaningful, with audience engagement in mind.
+- Re-read the current full script and revised it at the story level rather than waiting for line-by-line notes.
+- Main editorial decision: remove the contrived situation in which the whole family keeps waiting for the brother. In the 2015 central event, the family begins eating naturally while keeping his portion covered; he joins after his work call ends.
+- Removed the overly neat promise of a next-Friday lunch. The tiffin's return is now practical: the brother says he may use it again when he has to be out at lunchtime. The tiffin remains a real household object, not a forced metaphor.
+- Reduced repeated explanatory dialogue and strengthened the cause-and-effect link between the 2009 covered bowl, 2012 tiffin routine and 2015 family lunch.
+- Updated `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md`.
+- Revised editorial assessment: **463/500**, still **HOLD — awaiting user review; not approved**. Scores remain subjective and do not guarantee popularity. Actual narration duration and read-aloud dialect check remain outstanding.
+- Script update commit: `fe2727d4aec9d78823327a9b0a687016c1e9a479`.
