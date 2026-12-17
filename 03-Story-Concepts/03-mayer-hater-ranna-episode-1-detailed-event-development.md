@@ -3,7 +3,7 @@
 **Series:** মায়ের হাতের রান্না  
 **Episode working title:** যখন সবাই একসঙ্গে খেতে বসত  
 **Selected event:** Concept B — ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না  
-**Status:** Draft · Awaiting user review and approval  
+**Status:** Approved by user on 2026-12-17  
 **Date:** 2026-12-17
 
 ## 1. Approved creative foundation
@@ -158,4 +158,4 @@ This is a provisional editorial estimate; reassess after revisions.
 
 ## 10. Current recommendation and approval boundary
 
-This is a proposed detailed event sequence based on the user's approved Concept B. It is **not yet approved**. The next review should settle the brother's ordinary reason for returning late, the small item the sister keeps, and the brother's reciprocal gesture. Once this event sequence is explicitly approved, proceed to the Story Outline. Do not develop the hook or outline before approval.
+This detailed event sequence was explicitly approved by the user on 2026-12-17, with no requested changes. The brother's exact reason for returning late, the food item the sister keeps, and the reciprocal gesture remain open creative details for the next stage; approval of this event sequence does not lock those specifics. Proceed to the Story Outline. Do not develop the hook before the outline stage.
