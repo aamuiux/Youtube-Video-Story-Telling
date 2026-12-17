@@ -89,16 +89,19 @@ The user reframed this as a three-part family-through-time series, not three sep
 - The three episodes should connect as one larger family story, but each must also be emotionally and narratively understandable on its own.
 - The ending of the third episode should leave a gentle emotional invitation to spend time with one's parents, not merely sadness.
 
-### Status and open decisions
+### Episode 1 — Story Foundation draft and latest direction
 
-- The three-part series concept and the above creative direction are agreed.
-- This does **not** mean episode-level foundations, hooks, event designs, outlines or scripts have been approved; those stages remain to be developed and approved incrementally.
-- **Broad timeline explicitly agreed by user on 2026-12-17:** Episode 1: 1998–2000; Episode 2: 2008–2015; Episode 3: 2026. These are the agreed broad time windows; exact scene dates and continuity details remain open.
-- Next step: develop Episode 1's Story Foundation for review; after approval, proceed to Event Design. Do not jump ahead.
+- **Status:** Draft · Awaiting user approval. Draft file: `02-Story-Foundations/03-mayer-hater-ranna-episode-1-foundation-draft.md`.
+- **Family structure proposed by user:** father, mother, older son and younger daughter. The user wants the brother-sister relationship developed consistently across all three episodes: teasing, affection, sharing, the sister waiting or making small sacrifices for her brother, and the brother doing the same for her.
+- **Proposed ages retained for continuity planning:** older brother 10, younger sister 6 in Episode 1. These are not yet explicitly approved/locked.
+- **Additional user-requested theme:** the mother often serves everyone first and eats last; sometimes she does not get to share the meal with the family. Portray this with nuance and ordinary-life specificity, not as a universal family rule or a melodramatic self-sacrifice trope.
+- **Editorial direction affirmed by user:** avoid a disconnected collection of pleasant family moments. Reveal family relationships and daily life organically through a coherent event and purposeful scenes. The user values the editorial risk assessment and wants storytelling quality given close attention.
+- The user has not yet explicitly approved the revised Story Foundation. Do not begin Event Design until approval.
+- **Broad timeline explicitly agreed by user on 2026-12-17:** Episode 1: 1998–2000; Episode 2: 2008–2015; Episode 3: 2026. Exact scene dates and continuity details remain open.
 
 ## Current workflow state
 
 - Story 01: approved and closed.
 - Story 02: full script approved by user on 2026-12-17.
-- Story 03: three-part series direction and series name “মায়ের হাতের রান্না” agreed on 2026-12-17. Episode foundations and all subsequent creative artifacts remain open; the timeline is the next decision.
+- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 foundation is drafted with the user's latest family-structure and storytelling directions, but remains awaiting explicit approval.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
