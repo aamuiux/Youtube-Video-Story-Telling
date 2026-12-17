@@ -2,7 +2,7 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Episode:** যখন সবাই একসঙ্গে খেতে বসত  
-**Status:** Hook B selected by user · Awaiting explicit approval  
+**Status:** Hook B approved by user on 2026-12-17  
 **Hook target:** First 20 seconds  
 **Based on:** Approved Story Foundation, Event Design, Detailed Event Development and Story Outline
 
@@ -117,6 +117,6 @@ Subjective editorial assessment, out of 50. These scores estimate craft qualitie
 
 ## User selection and approval boundary
 
-**User selection (2026-12-17): Hook B — “একটা প্লেট এখনো পড়ে আছে”.** The user said Hook B appealed to them more and that they were in favour of it. This records the selected direction; it is not yet recorded as explicit final approval of the exact narration copy.
+**User approval (2026-12-17): Hook B — “একটা প্লেট এখনো পড়ে আছে”.** The user explicitly approved the exact Hook B narration copy and instructed the assistant to proceed to the full script.
 
-**Next step:** Present Hook B as the selected version and obtain explicit approval of its exact wording before proceeding to the full script. Do not treat selection alone as final approval.
+**Next step:** Full script draft created at `06-Full-Scripts/03-mayer-hater-ranna-episode-1-script-draft.md`. The full script remains a draft awaiting user review and approval.
