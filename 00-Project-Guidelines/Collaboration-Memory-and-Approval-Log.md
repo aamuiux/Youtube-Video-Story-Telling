@@ -111,5 +111,5 @@ The user reframed this as a three-part family-through-time series, not three sep
 
 - Story 01: approved and closed.
 - Story 02: full script approved by user on 2026-12-17.
-- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation and Concept B Event Design explicitly approved. Detailed Event Development explicitly approved on 2026-12-17. Next: Story Outline.
+- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation and Concept B Event Design explicitly approved. Detailed Event Development explicitly approved on 2026-12-17. Story Outline draft created at `05-Story-Outlines/03-mayer-hater-ranna-episode-1-outline-draft.md`; status: awaiting user review and approval. The outline uses six movements and preserves the approved event sequence. Next after outline approval: develop and compare at least three distinct hooks.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
