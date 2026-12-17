@@ -10,7 +10,7 @@
 ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না!
 
 **Thumbnail Copy Status:** Approved by user on 2026-12-17  
-**Full Script Status:** Draft · Awaiting user review  
+**Full Script Status:** Approved by user on 2026-12-17  
 **Series:** মায়ের হাতের রান্না  
 **Episode:** 1 of 3
 
@@ -363,5 +363,5 @@ Create an original instrumental background score for a warm, intimate Bengali fa
 - Sibling care shown through waiting and a small reciprocal food-sharing gesture.
 - Mother is shown eating later without framing her as a martyr.
 - No character design or visual assets included.
-- Open for user review: dialogue naturalness, specific meal details, pacing, duration and ending.
-- **Status:** Draft for review; not approved as a full script.
+- Full script reviewed and explicitly approved by the user on 2026-12-17.
+- **Status:** Approved by user; script content locked unless the user requests a revision.
