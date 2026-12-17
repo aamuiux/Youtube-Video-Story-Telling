@@ -1,6 +1,6 @@
 # Original Story Idea Bank — Version 1
 
-**Status:** Internally critiqued idea bank; all entries await user review and selection.  
+**Status:** Internally critiqued idea bank; Idea 01 approved and closed by user; Idea 02 scripted and awaiting user review; remaining entries await selection/review.  
 **Purpose:** Generate original, event-led Bengali stories for the channel.  
 **Research basis:** Bulbul Islam PDF benchmark (30 visible entries), critically revised Story Pattern Analysis and Content Opportunity Map.  
 **Important:** Reference-channel titles are used only as market/context signals. The ideas below are independently constructed; no reference plot is intentionally reproduced.
@@ -14,6 +14,8 @@ Score is an internal editorial estimate out of 100, not a prediction of views or
 ## Idea shortlist
 
 ### 01. খালের ওপর বাঁশের সাঁকো
+- **Current status:** Approved and closed by user on 2026-12-17.  
+- **Script:** `06-Full-Scripts/04-khaler-opor-bansher-sako-script-draft.md`  
 - **Premise:** বর্ষার আগে গ্রামের কয়েকটি বাড়ির মানুষ মিলে যে বাঁশের সাঁকো বানায়, সেটি কার উঠানের পাশ দিয়ে যাবে—এই ছোট সিদ্ধান্তে দুই প্রতিবেশী পরিবারের বহুদিনের সম্পর্ক বদলে যায়।
 - **Core relationship:** দুই প্রতিবেশী পরিবার; এক পরিবারের স্কুলপড়ুয়া মেয়ে ও অন্য পরিবারের বয়স্ক কর্তা।
 - **Conflict/stakes:** সাঁকোর পথ, জমির সীমানা, যাতায়াতের সুবিধা ও পুরোনো কথার মানে।
@@ -25,6 +27,9 @@ Score is an internal editorial estimate out of 100, not a prediction of views or
 - **Score:** 91/100.
 
 ### 02. খাতার শেষ পাতায় কার নাম?
+- **Current status:** Full script draft saved; awaiting user review and final approval.  
+- **Script:** `06-Full-Scripts/05-khatar-shesh-patay-kar-nam-script-draft.md`  
+- **Script QA:** 480/500 internal editorial score; Hook 48/50; meets project review threshold but is not user-approved.  
 - **Premise:** গ্রামের একটি ছোট দোকানে বাকির খাতার শেষ পাতায় এমন একজনের নাম পাওয়া যায়, যিনি বহু বছর আগে মারা গেছেন—এবং পরিবারের সবাই ধরে নেয় কেউ গোপনে তাঁর নামে ধার করেছে।
 - **Core relationship:** দোকানদার, মৃত ব্যক্তির ছেলে, এবং পুরোনো হিসাব জানেন এমন এক প্রতিবেশী।
 - **Conflict/stakes:** পরিবারের সম্মান, পুরোনো দেনা, দোকানদারের বিশ্বাসযোগ্যতা।
