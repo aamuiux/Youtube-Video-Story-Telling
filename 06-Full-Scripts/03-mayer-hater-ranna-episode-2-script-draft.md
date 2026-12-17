@@ -9,14 +9,14 @@
 **Thumbnail Subtext — Proposed:**  
 বড় হওয়ার পর একই বাড়িতেও সবার সময় মেলে না
 
-**Status:** Third Full Script Revision — awaiting user review  
+**Status:** APPROVED — User Approved on 2026-12-17  
 **Series:** মায়ের হাতের রান্না  
 **Episode:** 2 of 3
 
 ---
 
 # বড় হয়ে যাওয়ার দিনগুলো
-## Full Story Script — Third Editorial Revision
+## Full Story Script — Approved Version
 
 **সময়কাল:** ২০০৯–২০১৫  
 **মূল ঘটনা:** ২০১৫ সালের এক শুক্রবারে পরিবারের একসঙ্গে দুপুরের খাবার খাওয়া  
