@@ -113,12 +113,18 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Full script draft created at `06-Full-Scripts/03-mayer-hater-ranna-episode-1-script-draft.md` on 2026-12-17. It follows the approved six-movement outline and approved Hook B, with one continuous midday family meal as the narrative spine.
 - Script details selected during drafting: brother returns after playing with a nearby friend; sister has kept a small portion for him; brother reciprocates by sharing a preferred part from his own plate. These are script-level creative choices, not separately user-approved until the complete script is reviewed.
 - The script includes a Background Music Generation Prompt, as required by the project-wide rule.
-- **Full script status: Draft / Awaiting user review and approval.** Do not treat the approved hook or outline as approval of the full script.
+- **Full script status: Explicitly approved by the user on 2026-12-17.** The approved version is saved as `06-Full-Scripts/03-mayer-hater-ranna-episode-1-script-approved.md`.
+
+## Story 05 — approval log
+
+- **Story:** “খাতার শেষ পাতায় কার নাম?”
+- The user explicitly approved the revised full script on 2026-12-17. GitHub status was updated to **APPROVED — User Approved on 2026-12-17** in `06-Full-Scripts/05-khatar-shesh-patay-kar-nam-script-draft.md`.
+- Approved language corrections include consistent family terms “আব্বা/আম্মা”, “এখন” → “অহন”, and the spoken phrasing “স্বামী মারা যাওয়ার পর মাইয়াটারে নিয়া একাই থাকতেন।”
 
 ## Current workflow state
 
 - Story 01: approved and closed.
 - Story 02: full script approved by user on 2026-12-17.
-- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation, Concept B Event Design, Detailed Event Development, six-movement Story Outline and Hook B are explicitly approved. Episode 1 full script draft is now available for user review at `06-Full-Scripts/03-mayer-hater-ranna-episode-1-script-draft.md`.
-- Next step: user reviews the full script; do not begin final quality scoring/revision or later production stages until feedback/approval.
+- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 foundation, event direction, detailed event development, outline, hook and full script are approved. Episode 2 foundation is also approved. **Current next step: review the three Episode 2 Event Design options** in `03-Story-Concepts/03-mayer-hater-ranna-episode-2-event-design-options.md`. No option is approved yet; do not proceed to detailed event development, hook, outline or script until the user selects or revises a direction.
+- Story 05: full script approved by user on 2026-12-17.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
