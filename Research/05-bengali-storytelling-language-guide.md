@@ -39,6 +39,13 @@ Public channel titles use colloquial and regionally marked forms such as “ক�
 
 These are calibration examples only. Adapt vocabulary and grammar to each character and locality; do not reuse them mechanically.
 
+
+## ElevenLabs / text-to-speech spelling
+- Write the spoken form that should be heard, not only the compact conventional spelling. For example, use **“আছিলো”**, not “আছিল”, when the intended narration is “আছিলো”.
+- Apply the same pronunciation check to similar verb endings throughout the script. If the intended spoken sound is “ছিলো”, “হইলো” or “হইবো”, write that form consistently rather than leaving a spelling that may be read differently by the voice model.
+- Do not mechanically change every verb into dialect. Preserve the user's balanced spoken-Bengali style; make a spelling change only when it reflects the intended pronunciation.
+- Before exporting narration text, scan the entire script for shortened forms that ElevenLabs may pronounce differently from the intended delivery, then read the lines aloud once more.
+
 ## Script-level language QA gate
 Before saving any new or revised script, check:
 - Does it sound natural when read aloud?
