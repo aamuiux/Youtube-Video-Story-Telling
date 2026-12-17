@@ -128,3 +128,11 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 foundation, event direction, detailed event development, outline, hook and full script are approved. Episode 2 foundation is also approved. **Episode 2 Event Design decision (2026-12-17):** User explicitly wants all three concepts A, B and C combined into one connected story, not a single selected concept. The integrated direction is approved. Detailed Event Development is drafted in `03-Story-Concepts/03-mayer-hater-ranna-episode-2-detailed-event-development.md`; it combines the changing family meal schedule, the tiffin/home-food connection as the older brother spends more time away, and a later rare day when everyone makes time to eat together. The identified risks are addressed in the development document. **Current next step: user reviews the integrated Detailed Event Development.** Do not start Hook or Outline until this event development is reviewed/approved.
 - Story 05: full script approved by user on 2026-12-17.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
+
+
+### Episode 2 — work update (2026-12-17)
+
+- User instructed to begin work according to the agreed workflow.
+- Revised the Episode 2 Detailed Event Development to clarify the proposed age continuity, the older brother's possible study/training-to-work progression, the practical reason for carrying lunch, and the ordinary-day setup for the 2015 family meal.
+- Updated file: `03-Story-Concepts/03-mayer-hater-ranna-episode-2-detailed-event-development.md`.
+- **Status remains: Revised working draft — awaiting user review; not approved.** The combined A/B/C direction remains approved, but this revision is not yet approved. Next stage after explicit approval: scene-based Story Outline.
