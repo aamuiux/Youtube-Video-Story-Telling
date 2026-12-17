@@ -159,3 +159,14 @@ The user reframed this as a three-part family-through-time series, not three sep
 - User identified that the Episode 2 full-script narrator still sounded too standard/formal Bengali, despite some regional vocabulary and dialogue.
 - Revised the narration throughout `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md` to use more natural regional spoken sentence structures, verb forms, word choices and oral rhythm, not merely isolated dialect words.
 - Preserved the story events and dialogue while revising narrator passages. The script remains a draft awaiting user review; this language revision is not approval of the full script.
+
+
+### Episode 2 — full-script structural and emotional revision (2026-12-17)
+
+- Following the user's instruction, revised the full script beyond surface-level narration polishing, focusing on three priorities: story logic, consistent regional spoken narration, and a stronger emotional payoff.
+- Updated `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md`.
+- Structural changes: the 2015 lunch now has a clearer action chain; the brother's work call delays the promised meal; the mother and sister actively prepare rather than only wait; the sister notices the mother's effort; the brother returns and joins the meal. The 2009 and 2012 memories now connect more directly to the sister's changed role and the tiffin's practical history.
+- Emotional payoff: the siblings exchange food in a way that recalls their earlier everyday care, while the mother and father participate in the shared meal. The tiffin returns as a natural household object rather than an over-explained metaphor.
+- Narration has been rewritten toward consistent oral regional Bengali sentence construction and rhythm. It remains subject to a read-aloud language pass.
+- **Status:** Revised Full Script Draft — awaiting user review. This revision is not approved. Title and thumbnail copy remain proposed.
+- Confirmed commit: `a051b456322b1c6a15b8163f6b9f28fcf1e0b42d`.
