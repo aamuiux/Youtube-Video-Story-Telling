@@ -217,10 +217,13 @@ Create an original instrumental background score for a grounded, cinematic Benga
 - Pacing & Flow: 43/50
 - Authenticity & Research: 42/50
 - Ending & Emotional Payoff: 44/50
-- **Total: 436/500**
+- **Total: 436/500 — FAIL (minimum required: 480/500)**
 
-### Remaining weaknesses / fixes before final approval
+### Mandatory revision gate — minimum 480/500
+This draft cannot be presented as review-ready until it scores at least 480/500 after substantive revision. No score inflation or cosmetic edits to force a pass.
+
+### Remaining weaknesses / fixes before review readiness
 - Add a stronger distinctive personal detail for Karিম and Aziz so their disagreement is not only about the path.
 - Verify the practical bamboo bridge details and local terminology if presenting as documentary-real; otherwise retain as clearly fictional.
 - Trim repeated explanation in the middle.
-- This score is an editorial estimate, not a performance prediction. Script remains a draft awaiting user review.
+- This score is an editorial estimate, not a performance prediction. The user's required minimum is now 480/500. At 436/500 this draft is NOT review-ready; revise the actual story, then rescore all ten dimensions honestly. Do not inflate scores to pass.
