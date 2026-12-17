@@ -170,3 +170,14 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Narration has been rewritten toward consistent oral regional Bengali sentence construction and rhythm. It remains subject to a read-aloud language pass.
 - **Status:** Revised Full Script Draft — awaiting user review. This revision is not approved. Title and thumbnail copy remain proposed.
 - Confirmed commit: `a051b456322b1c6a15b8163f6b9f28fcf1e0b42d`.
+
+
+### Episode 2 — second full-script revision and editorial QA (2026-12-17)
+
+- At the user's request, revised the full script again to address the five weaker dimensions from the prior 397/500 review: pacing and transitions, spoken authenticity, event logic/conflict, curiosity/retention, and character development.
+- Strengthened the 2015 lunch's causal chain: the brother's explicit promise the previous night, the family's preparations, the work call that interrupts the meal, the sister's active role in preparing the table, and the brother's more concrete commitment to coordinate the next visit.
+- Reworked the 2009 and 2012 flashbacks so each is triggered by an object/action in 2015 and directly advances the changing family routine. The sister's growth is shown through practical actions; the brother's care is shown through his attention to her exam and preferences, not explanatory narration alone.
+- Revised narration and dialogue for more consistent regional oral phrasing. A final read-aloud check remains necessary; the authenticity score is therefore not overstated.
+- Updated script: `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md`.
+- Revised editorial score: **455/500** (previous 397/500). Revised dimensions: Hook 46, Concept 47, Character 45, Event/Conflict 45, Emotional Depth 46, Curiosity/Retention 45, Dialogue 45, Pacing 45, Authenticity/Language 44, Ending/Payoff 47.
+- **Status: HOLD — awaiting user review; not approved.** The score is an editorial assessment, not a performance guarantee. Do not mark approved until the user explicitly approves the full script.
