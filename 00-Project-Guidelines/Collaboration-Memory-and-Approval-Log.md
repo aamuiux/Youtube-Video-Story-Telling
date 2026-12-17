@@ -107,9 +107,18 @@ The user reframed this as a three-part family-through-time series, not three sep
 - **Detailed Event Development explicitly approved by the user on 2026-12-17**, with no requested changes. File: `03-Story-Concepts/03-mayer-hater-ranna-episode-1-detailed-event-development.md`. It contains seven connected beats. The brother's exact reason for returning late, the food item kept by the sister, and the brother's reciprocal gesture remain open creative details for outline/script development; they were not separately fixed by this approval.
 - Event Design file: `03-Story-Concepts/03-mayer-hater-ranna-episode-1-event-design-draft.md`.
 
+### Episode 1 — Hook and Full Script (2026-12-17)
+
+- **Hook B — “একটা প্লেট এখনো পড়ে আছে” — explicitly approved by the user on 2026-12-17.** The exact approved narration copy is in `04-Hook-Development/03-mayer-hater-ranna-episode-1-hook-options.md`.
+- Full script draft created at `06-Full-Scripts/03-mayer-hater-ranna-episode-1-script-draft.md` on 2026-12-17. It follows the approved six-movement outline and approved Hook B, with one continuous midday family meal as the narrative spine.
+- Script details selected during drafting: brother returns after playing with a nearby friend; sister has kept a small portion for him; brother reciprocates by sharing a preferred part from his own plate. These are script-level creative choices, not separately user-approved until the complete script is reviewed.
+- The script includes a Background Music Generation Prompt, as required by the project-wide rule.
+- **Full script status: Draft / Awaiting user review and approval.** Do not treat the approved hook or outline as approval of the full script.
+
 ## Current workflow state
 
 - Story 01: approved and closed.
 - Story 02: full script approved by user on 2026-12-17.
-- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation and Concept B Event Design explicitly approved. Detailed Event Development explicitly approved on 2026-12-17. Story Outline draft created at `05-Story-Outlines/03-mayer-hater-ranna-episode-1-outline-draft.md`; status: awaiting user review and approval. The outline uses six movements and preserves the approved event sequence. Next after outline approval: develop and compare at least three distinct hooks.
+- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation, Concept B Event Design, Detailed Event Development, six-movement Story Outline and Hook B are explicitly approved. Episode 1 full script draft is now available for user review at `06-Full-Scripts/03-mayer-hater-ranna-episode-1-script-draft.md`.
+- Next step: user reviews the full script; do not begin final quality scoring/revision or later production stages until feedback/approval.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
