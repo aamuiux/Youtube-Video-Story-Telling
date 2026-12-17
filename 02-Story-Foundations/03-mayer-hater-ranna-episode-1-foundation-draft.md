@@ -2,7 +2,7 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Episode working title:** যখন সবাই একসঙ্গে খেতে বসত  
-**Status:** Draft · Awaiting user approval  
+**Status:** Approved by user on 2026-12-17  
 **Last updated:** 2026-12-17
 
 ## Series context
