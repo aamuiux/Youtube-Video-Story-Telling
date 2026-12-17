@@ -207,6 +207,14 @@
 
 কারণ এইবার শুধু সাঁকো বানানো হয় নাই, কার কোন জায়গায় অসুবিধা—সেই কথাটাও সবাই মিইলা ঠিক কইরা নিছে।
 
+## Outro — Draft
+
+আপনাদের গ্রামেও কি এমন কোনো সাঁকো ছিল? কিংবা এমন কোনো রাস্তা, যেটা নিয়ে একসময় দুই পরিবারের মধ্যে কথা কাটাকাটি হয়েছিল? কী নিয়ে সমস্যা হয়েছিল, আর শেষ পর্যন্ত কীভাবে মিটেছিল—কমেন্টে জানাবেন। আপনাদের অভিজ্ঞতার গল্পও শুনতে চাই।
+
+একটা ছোট ভুল বোঝাবুঝি থেকেও অনেক সময় মানুষের মধ্যে দূরত্ব তৈরি হয়। আবার একটু কথা বললে, অন্যের অসুবিধাটা বুঝতে চাইলে সেই দূরত্ব কমেও যায়। আজকের গল্পে করিম আর আজিজের মধ্যে সেটাই হলো।
+
+আজকের মতো এখানেই শেষ করছি। সামনে আবার দেখা হবে নতুন একটা গল্প নিয়ে। ভালো থাকবেন সবাই।
+
 ## Background Music Generation Prompt
 
 Create an original instrumental background score for a grounded, cinematic Bengali rural-life story about neighbours rebuilding a bamboo footbridge before monsoon and resolving a quiet disagreement. Warm, observational and gently suspenseful rather than melodramatic. Use restrained acoustic plucked strings, soft bamboo flute phrases, subtle hand percussion and light ambient textures. Begin with a practical, communal village-work feeling; introduce a mild unresolved motif during the disagreement; gradually open into a warmer, cooperative texture as the neighbours listen and rebuild together. End with a calm, understated sense of everyday reconciliation. No vocals, no lyrics, no dramatic orchestral swells, no heavy drums, no imitation of existing songs or artists. Leave generous space for Bengali narration; keep music low and supportive.
