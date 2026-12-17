@@ -2,7 +2,7 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Episode working title:** যখন সবাই একসঙ্গে খেতে বসত  
-**Status:** Draft · Awaiting user selection and approval  
+**Status:** Concept B explicitly approved by user on 2026-12-17  
 **Date:** 2026-12-17
 
 ## Approved foundation to preserve
@@ -75,4 +75,4 @@ Keep only scenes with YES to all three. Apply Smoke Test and Dryness Check to th
 
 ## Approval boundary and next step
 
-No event concept has been selected or approved yet. The user should choose a preferred direction or request a blend/revision. Only after explicit selection/approval should the event design be locked and the project proceed to the next stage. Do not develop hooks or the outline yet.
+**Concept B — “ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না” — explicitly approved by user on 2026-12-17.** Approval applies to this event direction, not to a detailed scene sequence, hook, outline or script. The core event remains: the younger sister delays eating until her older brother returns; a small, believable exchange reveals their bond; the mother has been occupied serving and eats later. Develop the next stage from this approved direction without turning the wait into melodrama. Do not treat Concepts A or C as selected.
