@@ -91,17 +91,17 @@ The user reframed this as a three-part family-through-time series, not three sep
 
 ### Episode 1 — Story Foundation draft and latest direction
 
-- **Status:** Draft · Awaiting user approval. Draft file: `02-Story-Foundations/03-mayer-hater-ranna-episode-1-foundation-draft.md`.
+- **Status:** Explicitly approved by user on 2026-12-17. Approved foundation file: `02-Story-Foundations/03-mayer-hater-ranna-episode-1-foundation-draft.md`.
 - **Family structure proposed by user:** father, mother, older son and younger daughter. The user wants the brother-sister relationship developed consistently across all three episodes: teasing, affection, sharing, the sister waiting or making small sacrifices for her brother, and the brother doing the same for her.
-- **Proposed ages retained for continuity planning:** older brother 10, younger sister 6 in Episode 1. These are not yet explicitly approved/locked.
+- **Ages included in the approved foundation:** older brother 10, younger sister 6 in Episode 1. These are approved as the starting continuity ages.
 - **Additional user-requested theme:** the mother often serves everyone first and eats last; sometimes she does not get to share the meal with the family. Portray this with nuance and ordinary-life specificity, not as a universal family rule or a melodramatic self-sacrifice trope.
 - **Editorial direction affirmed by user:** avoid a disconnected collection of pleasant family moments. Reveal family relationships and daily life organically through a coherent event and purposeful scenes. The user values the editorial risk assessment and wants storytelling quality given close attention.
-- The user has not yet explicitly approved the revised Story Foundation. Do not begin Event Design until approval.
+- User explicitly confirmed on 2026-12-17 that they had already reviewed and approved the Story Foundation. Event Design is now the next stage; do not jump to hooks or outlines.
 - **Broad timeline explicitly agreed by user on 2026-12-17:** Episode 1: 1998–2000; Episode 2: 2008–2015; Episode 3: 2026. Exact scene dates and continuity details remain open.
 
 ## Current workflow state
 
 - Story 01: approved and closed.
 - Story 02: full script approved by user on 2026-12-17.
-- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 foundation is drafted with the user's latest family-structure and storytelling directions, but remains awaiting explicit approval.
+- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation explicitly approved by user on 2026-12-17. Proceed to Event Design.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
