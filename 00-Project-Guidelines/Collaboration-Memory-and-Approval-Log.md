@@ -153,3 +153,9 @@ The user reframed this as a three-part family-through-time series, not three sep
 - The draft includes proposed YouTube title and thumbnail copy at the beginning, and a story-specific original instrumental music prompt at the end.
 - Regional spoken Bengali is required throughout narration and dialogue, not just selected dialogue words. Keep আব্বা/আম্মা, অহন, and the user's established regional phrasing consistent.
 - **Current status:** Full Script is a draft awaiting user review; title/thumbnail copy are proposed, not approved. Do not mark the script approved until the user explicitly approves it.
+
+### Episode 2 — narrator language revision (2026-12-17)
+
+- User identified that the Episode 2 full-script narrator still sounded too standard/formal Bengali, despite some regional vocabulary and dialogue.
+- Revised the narration throughout `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md` to use more natural regional spoken sentence structures, verb forms, word choices and oral rhythm, not merely isolated dialect words.
+- Preserved the story events and dialogue while revising narrator passages. The script remains a draft awaiting user review; this language revision is not approval of the full script.
