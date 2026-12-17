@@ -20,6 +20,14 @@ Public channel titles use colloquial and regionally marked forms such as “ক�
 - Preserve clarity for listeners across Bangladesh. Do not make every sentence heavily dialectal or difficult to understand.
 - Keep emotional moments restrained and human; avoid literary metaphors, ornate adjectives, preachy summaries and artificial “গ্রাম্য” caricature.
 
+
+## Narrator voice: spoken language, not formal “শুদ্ধ ভাষা”
+- The narrator follows the same spoken-Bengali language standard as the characters. Do not switch into formal, textbook, literary or broadcast-style “শুদ্ধ বাংলা” just because a line is narration.
+- Narration should sound like a person naturally telling the story aloud to familiar listeners. Use everyday spoken sentence structures and natural verb forms; it must be voice-friendly, not essay-like.
+- Dialogue may carry a little more local flavour, but narration must not become formal standard Bengali. Keep both in the same overall spoken register.
+- Keep the user's preferred balance: do not force every word into dialect. For example, a natural line can be “এতদিন তো এই দিক দিয়েই সবাই যাতায়াত করছে। অহন আবার সমস্যা কী?” Preserve familiar phrases such as “এই দিক দিয়েই” when that is how a person would naturally say it.
+- When choosing between a polished written sentence and a natural spoken sentence, prefer the natural spoken one, while keeping the meaning immediately clear to listeners across Bangladesh.
+
 ## Dialect consistency rules
 1. Do not mix incompatible regional forms just to sound rural.
 2. Select a plausible speech register for the fictional setting before drafting. If the exact district is unspecified, use broadly understandable Bangladeshi colloquial Bengali with a light rural inflection; do not falsely label it as a specific district dialect.
