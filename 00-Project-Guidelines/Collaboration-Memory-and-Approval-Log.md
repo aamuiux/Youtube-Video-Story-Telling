@@ -136,3 +136,12 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Revised the Episode 2 Detailed Event Development to clarify the proposed age continuity, the older brother's possible study/training-to-work progression, the practical reason for carrying lunch, and the ordinary-day setup for the 2015 family meal.
 - Updated file: `03-Story-Concepts/03-mayer-hater-ranna-episode-2-detailed-event-development.md`.
 - **Status remains: Revised working draft — awaiting user review; not approved.** The combined A/B/C direction remains approved, but this revision is not yet approved. Next stage after explicit approval: scene-based Story Outline.
+
+### Episode 2 — central-event revision and Story Outline (2026-12-17)
+
+- User reviewed the integrated Event Development and identified gaps in causal continuity, the older brother's study/training-to-work progression, the motivation for the 2015 family meal, sibling relationship development, parents' roles, and an unsupported assumption about the father's work schedule.
+- User accepted the editorial decision to make one central family event the story's spine rather than arranging three separate events across 2009, 2012 and 2015. User explicitly instructed: proceed to Story Outline, strengthen the event logic and retention through story structure rather than by merely increasing dialogue or emotional language.
+- The revised direction is accepted for outlining. The central event is a 2015 family lunch that the family has promised to share; the 2009 and 2012 moments are short, causally triggered flashbacks that explain how their meal routine and sibling care changed. They are not standalone story episodes or a disconnected nostalgia montage.
+- Mandatory language rule reaffirmed by user: regional spoken Bengali must shape narration as well as dialogue, including sentence construction, verb forms, word choice and oral rhythm. Preserve আব্বা/আম্মা, অহন, মাইয়াটারে where contextually appropriate, and the user's previously specified spoken phrasing. Do not use a few dialect words over otherwise standard written Bengali.
+- Created 03-Story-Concepts/03-mayer-hater-ranna-episode-2-story-outline.md.
+- Current status: Story Outline drafted and awaiting user review; not approved. Hook Development and Full Script remain separate later stages and must not begin until the Outline is approved.
