@@ -240,7 +240,7 @@ Score is an internal editorial estimate out of 100, not a prediction of views or
 
 | Idea | Script file | Current status | Internal review |
 |---|---|---|---|
-| #01 খালের ওপর বাঁশের সাঁকো | `06-Full-Scripts/04-khaler-opor-bansher-sako-script-draft.md` | Draft — Awaiting User Review | First pass: 436/500; below the 450 target. Needs a stronger personal stake for both neighbours and one more revision before it is review-ready. |
+| #01 খালের ওপর বাঁশের সাঁকো | `06-Full-Scripts/04-khaler-opor-bansher-sako-script-draft.md` | Draft — Awaiting User Review | First pass: 436/500; below the 450 target. Needs substantive revision; review-readiness gate is now 480/500 minimum. Strengthen both neighbours' personal stakes, causal escalation and earned payoff; no score inflation. |
 
 ## Next step
-Revise #01 until it meets the 450/500 quality target, then draft the next highest-priority ideas as complete 10–15 minute scripts, one by one. Each script must pass the Scene Admission Gate, Smoke Test, Dryness Check, Hook review and 500-point Critical Quality Scorecard. Save each as **Draft — Awaiting User Review**. No script is approved or scheduled for publication without the user's explicit approval.
+Revise #01 until it meets the 480/500 minimum quality target, then draft the next highest-priority ideas as complete 10–15 minute scripts, one by one. Each script must pass the Scene Admission Gate, Smoke Test, Dryness Check, Hook review and 500-point Critical Quality Scorecard (minimum 480/500; Hook minimum 48/50). Save each as **Draft — Awaiting User Review**. No script is approved or scheduled for publication without the user's explicit approval.
