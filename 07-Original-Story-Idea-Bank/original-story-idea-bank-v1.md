@@ -236,5 +236,11 @@ Score is an internal editorial estimate out of 100, not a prediction of views or
 - Coincidence risks (#12/#17) and familiar tropes (#03/#06) are explicitly held.
 - Factual checks are required before scripting where local practices, education costs, agriculture or shared-resource customs matter.
 
+## Script development log
+
+| Idea | Script file | Current status | Internal review |
+|---|---|---|---|
+| #01 খালের ওপর বাঁশের সাঁকো | `06-Full-Scripts/04-khaler-opor-bansher-sako-script-draft.md` | Draft — Awaiting User Review | First pass: 436/500; below the 450 target. Needs a stronger personal stake for both neighbours and one more revision before it is review-ready. |
+
 ## Next step
-Draft the highest-priority original stories as complete 10–15 minute scripts, one by one. Each script must pass the Scene Admission Gate, Smoke Test, Dryness Check, Hook review and 500-point Critical Quality Scorecard. Save each as **Draft — Awaiting User Review**. No script is approved or scheduled for publication without the user's explicit approval.
+Revise #01 until it meets the 450/500 quality target, then draft the next highest-priority ideas as complete 10–15 minute scripts, one by one. Each script must pass the Scene Admission Gate, Smoke Test, Dryness Check, Hook review and 500-point Critical Quality Scorecard. Save each as **Draft — Awaiting User Review**. No script is approved or scheduled for publication without the user's explicit approval.
