@@ -2,7 +2,7 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Working title:** বড় হয়ে যাওয়ার দিনগুলো  
-**Status:** Revised working draft — awaiting user review; not approved  
+**Status:** Approved by user on 2026-12-17 — revised central-event direction accepted; superseded by the scene-based Story Outline for next-stage review  
 **Time window:** 2008–2015  
 **Setting:** Episode 1-এর একই কাল্পনিক গ্রামঘেঁষা ছোট জনপদ  
 **Family:** একই আব্বা, আম্মা, বড় ছেলে ও ছোট মেয়ে  
@@ -102,4 +102,4 @@ Outline-এ নেওয়ার আগে প্রতিটি দৃশ্�
 
 ## 7. Current status and next step
 
-এই ফাইলটি revised working draft; এখনো ব্যবহারকারীর অনুমোদন পায়নি। Event Development অনুমোদিত হলে পরবর্তী ধাপ হবে ৮টি beat-কে দৃশ্যভিত্তিক Story Outline-এ রূপ দেওয়া। প্রতিটি দৃশ্যের উদ্দেশ্য, চরিত্র, ঘটনা, সংলাপের কাজ, আবেগের পরিবর্তন ও transition নির্দিষ্ট করা হবে।
+ব্যবহারকারী ২০২৬-১২-১৭ তারিখে সংশোধিত কেন্দ্রীয়-ঘটনা ভিত্তিক দিকনির্দেশনা গ্রহণ করে Story Outline-এ এগোতে স্পষ্ট নির্দেশ দিয়েছেন। তিনটি সময়ের ঘটনাকে আলাদা গল্প না করে ২০১৫ সালের একটি কেন্দ্রীয় পারিবারিক দুপুরের খাবারকে মেরুদণ্ড করা হবে; ২০০৯ ও ২০১২ সালের অংশগুলো বর্তমান ঘটনার সঙ্গে যুক্ত সংক্ষিপ্ত, কারণনির্ভর স্মৃতি হিসেবে ব্যবহৃত হবে। এই Event Development-এর পরবর্তী ধাপ হিসেবে scene-based Story Outline তৈরি করা হয়েছে। Outline-এর নিজস্ব অনুমোদন এখনো বাকি।
