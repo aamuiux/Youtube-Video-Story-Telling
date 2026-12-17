@@ -3,7 +3,7 @@
 **Series:** মায়ের হাতের রান্না  
 **Episode working title:** যখন সবাই একসঙ্গে খেতে বসত  
 **Time:** 1998–2000  
-**Status:** Draft · Awaiting user review and approval  
+**Status:** Approved by user on 2026-12-17  
 **Outline stage:** Story Outline (not a hook or full script)  
 **Based on:** Approved Story Foundation, Concept B Event Design and Detailed Event Development
 
@@ -193,7 +193,7 @@ End on an observed, ordinary moment from the same meal. Do not jump years ahead,
 
 ## 10. Approval boundary and next step
 
-This Story Outline is a **draft awaiting user review and approval**. Approval of the Foundation, Concept B and Detailed Event Development does not automatically approve this outline.
+This Story Outline was explicitly approved by the user on 2026-12-17. Approval applies to this outline version.
 
 After explicit approval:
 1. Develop at least three distinct opening hooks.
