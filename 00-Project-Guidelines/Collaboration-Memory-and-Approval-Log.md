@@ -193,3 +193,12 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Updated `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md`.
 - Revised editorial assessment: **463/500**, still **HOLD — awaiting user review; not approved**. Scores remain subjective and do not guarantee popularity. Actual narration duration and read-aloud dialect check remain outstanding.
 - Script update commit: `fe2727d4aec9d78823327a9b0a687016c1e9a479`.
+
+
+### Episode 2 — Full Script approval (2026-12-17)
+
+- User explicitly approved the third full-script revision of **“বড় হয়ে যাওয়ার দিনগুলো”** on 2026-12-17.
+- Updated `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md` status to **APPROVED — User Approved on 2026-12-17**. The approved version is the third editorial revision (463/500 editorial assessment).
+- Approval applies to the full script only. The proposed YouTube title and thumbnail copy remain proposals unless separately approved.
+- Episode 2 full script is now closed as approved. Next step in the three-episode series is Episode 3 development, following the established workflow and approved series direction.
+- Confirmed script approval commit: `2f68da319740af51f1cedb977272896e1573aac7`.
