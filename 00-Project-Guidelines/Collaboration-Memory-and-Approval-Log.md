@@ -104,6 +104,7 @@ The user reframed this as a three-part family-through-time series, not three sep
 - **Concept B — “ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না” — explicitly approved by the user.** The younger sister waits to eat until her older brother returns; a small, believable exchange reveals their sibling bond; the mother has been serving and eats later.
 - Concepts A and C were considered but not selected.
 - Approval is limited to the event direction. Detailed beats/scenes, hook, outline and full script remain unapproved and must be developed incrementally.
+- A detailed event-development draft was created at `03-Story-Concepts/03-mayer-hater-ranna-episode-1-detailed-event-development.md`; it remains awaiting user review and approval. It proposes seven connected beats, with the brother's exact reason for returning late, the food item kept by the sister, and the brother's reciprocal gesture still open.
 - Event Design file: `03-Story-Concepts/03-mayer-hater-ranna-episode-1-event-design-draft.md`.
 
 ## Current workflow state
