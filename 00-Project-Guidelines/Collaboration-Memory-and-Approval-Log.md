@@ -104,12 +104,12 @@ The user reframed this as a three-part family-through-time series, not three sep
 - **Concept B — “ভাই না ফেরা পর্যন্ত বোনের খাওয়া হবে না” — explicitly approved by the user.** The younger sister waits to eat until her older brother returns; a small, believable exchange reveals their sibling bond; the mother has been serving and eats later.
 - Concepts A and C were considered but not selected.
 - Approval is limited to the event direction. Detailed beats/scenes, hook, outline and full script remain unapproved and must be developed incrementally.
-- A detailed event-development draft was created at `03-Story-Concepts/03-mayer-hater-ranna-episode-1-detailed-event-development.md`; it remains awaiting user review and approval. It proposes seven connected beats, with the brother's exact reason for returning late, the food item kept by the sister, and the brother's reciprocal gesture still open.
+- **Detailed Event Development explicitly approved by the user on 2026-12-17**, with no requested changes. File: `03-Story-Concepts/03-mayer-hater-ranna-episode-1-detailed-event-development.md`. It contains seven connected beats. The brother's exact reason for returning late, the food item kept by the sister, and the brother's reciprocal gesture remain open creative details for outline/script development; they were not separately fixed by this approval.
 - Event Design file: `03-Story-Concepts/03-mayer-hater-ranna-episode-1-event-design-draft.md`.
 
 ## Current workflow state
 
 - Story 01: approved and closed.
 - Story 02: full script approved by user on 2026-12-17.
-- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation explicitly approved by user on 2026-12-17. Proceed to Event Design.
+- Story 03: three-part series direction, series name “মায়ের হাতের রান্না”, and broad timeline agreed on 2026-12-17. Episode 1 Story Foundation and Concept B Event Design explicitly approved. Detailed Event Development explicitly approved on 2026-12-17. Next: Story Outline.
 - During scriptwriting, maintain the user's scope boundary: story and plot only; no character design/build.
