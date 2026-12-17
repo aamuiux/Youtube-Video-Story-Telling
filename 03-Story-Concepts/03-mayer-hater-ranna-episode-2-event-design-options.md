@@ -2,11 +2,11 @@
 
 **Series:** মায়ের হাতের রান্না  
 **Episode working title:** বড় হয়ে যাওয়ার দিনগুলো  
-**Status:** Draft — Three concepts for user review; no event direction approved yet  
+**Status:** APPROVED — User selected an integrated approach combining Concepts A, B and C on 2026-12-17  
 **Time window:** 2008–2015  
 **Setting:** Episode 1-এর একই কাল্পনিক গ্রামঘেঁষা ছোট জনপদ  
 **Family:** একই আব্বা, আম্মা, বড় ছেলে ও ছোট মেয়ে  
-**Next gate:** User selects or revises one event direction. No hook, outline or full script before approval.
+**Decision:** All three concepts are to be developed as one connected Episode 2 story, not as separate alternatives. See `03-mayer-hater-ranna-episode-2-detailed-event-development.md`.
 
 ## 1. Episode purpose
 
