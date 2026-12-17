@@ -145,3 +145,11 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Mandatory language rule reaffirmed by user: regional spoken Bengali must shape narration as well as dialogue, including sentence construction, verb forms, word choice and oral rhythm. Preserve আব্বা/আম্মা, অহন, মাইয়াটারে where contextually appropriate, and the user's previously specified spoken phrasing. Do not use a few dialect words over otherwise standard written Bengali.
 - Created 03-Story-Concepts/03-mayer-hater-ranna-episode-2-story-outline.md.
 - Current status: Story Outline drafted and awaiting user review; not approved. Hook Development and Full Script remain separate later stages and must not begin until the Outline is approved.
+### Episode 2 — Story Outline review and Full Script draft (2026-12-17)
+
+- User reviewed the Episode 2 Story Outline and said it was stronger and looked good; user agreed to proceed to Full Script writing. This is approval to proceed with scriptwriting, not approval of the full script itself.
+- Created `06-Full-Scripts/03-mayer-hater-ranna-episode-2-script-draft.md`.
+- Script structure: 2015 family lunch is the central event; 2009 and 2012 memories are triggered by present-day food/objects and return to the central event. The 2012 tiffin carrier is established as a practical object with a history, not an abstract symbol.
+- The draft includes proposed YouTube title and thumbnail copy at the beginning, and a story-specific original instrumental music prompt at the end.
+- Regional spoken Bengali is required throughout narration and dialogue, not just selected dialogue words. Keep আব্বা/আম্মা, অহন, and the user's established regional phrasing consistent.
+- **Current status:** Full Script is a draft awaiting user review; title/thumbnail copy are proposed, not approved. Do not mark the script approved until the user explicitly approves it.
