@@ -202,3 +202,13 @@ The user reframed this as a three-part family-through-time series, not three sep
 - Approval applies to the full script only. The proposed YouTube title and thumbnail copy remain proposals unless separately approved.
 - Episode 2 full script is now closed as approved. Next step in the three-episode series is Episode 3 development, following the established workflow and approved series direction.
 - Confirmed script approval commit: `2f68da319740af51f1cedb977272896e1573aac7`.
+
+
+### Episode 3 — Full Script approval (2026-12-18)
+
+- User explicitly approved the full script **“চৌদ্দজনের খাবার”** on 2026-12-18.
+- Approved file: `06-Full-Scripts/03-mayer-hater-ranna-episode-3-script-approved.md`.
+- Editorial assessment recorded in the approved file: **484/500**. This is a subjective editorial score, not a guarantee of audience performance.
+- Approval applies to the full script. The proposed YouTube title and thumbnail copy are included as production proposals and are not separately approved unless the user confirms them.
+- Episode 3 full script is now approved. This completes the three full scripts in the “মায়ের হাতের রান্না” series.
+- Confirmed script commit: `43d49398d20b052774ef0bc653b9ad332c226c1e`.
